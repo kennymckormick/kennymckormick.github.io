@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T13:02:41+00:00",
+  "generated_at": "2026-11-29T13:17:58+00:00",
   "sources": {
     "scholar": "https://scholar.google.com/citations?user=vi3W-m8AAAAJ&hl=en&pagesize=100",
     "github": "https://github.com/kennymckormick"
@@ -26,33 +26,35 @@
       "Generative AI"
     ],
     "metrics": {
-      "citations": 18992,
-      "citations_recent": 18899,
+      "citations": 19448,
+      "citations_recent": 19355,
       "h_index": 49,
       "h_index_recent": 49,
-      "i10_index": 74,
-      "i10_index_recent": 74
+      "i10_index": 75,
+      "i10_index_recent": 75
     },
     "metrics_display": {
-      "citations": "18,992",
-      "citations_recent": "18,899",
+      "citations": "19,448",
+      "citations_recent": "19,355",
       "h_index": "49",
       "h_index_recent": "49",
-      "i10_index": "74",
-      "i10_index_recent": "74"
+      "i10_index": "75",
+      "i10_index_recent": "75"
     },
-    "publication_count": 89,
+    "publication_count": 90,
     "selected_count": 24,
-    "full_author_count": 89,
+    "full_author_count": 90,
     "metadata_count": 88
   },
   "sync": {
-    "profile_rows": 89,
-    "unique_scholar_ids": 89,
+    "profile_rows": 90,
+    "unique_scholar_ids": 90,
     "duplicate_entries": [],
     "detail_pages_fetched": 0,
-    "detail_fetch_failures": [],
-    "full_author_count": 89,
+    "detail_fetch_failures": [
+      "vi3W-m8AAAAJ:NyGDZy8z5eUC"
+    ],
+    "full_author_count": 90,
     "metadata_count": 88
   },
   "selection_policy": {
@@ -218,7 +220,7 @@
       "venue_display": "Technical Report, 2026",
       "venue_short": "Technical Report",
       "year": 2026,
-      "citations": 596,
+      "citations": 600,
       "metadata": [
         {
           "key": "publication_date",
@@ -345,7 +347,7 @@
       "venue_display": "ICLR, 2026",
       "venue_short": "ICLR",
       "year": 2026,
-      "citations": 247,
+      "citations": 270,
       "metadata": [
         {
           "key": "publication_date",
@@ -377,7 +379,7 @@
       "github": {
         "name": "MMSI-Bench",
         "full_name": "InternRobotics/MMSI-Bench",
-        "url": "https://github.com/InternRobotics/MMSI-Bench",
+        "url": "https://github.com/Sage-PhysicalAI/MMSI-Bench",
         "description": "[ICLR 2026] MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence",
         "stars": 113,
         "stars_display": "113",
@@ -391,7 +393,7 @@
       },
       "thumbnail": "/images/publications/mmsi-bench.webp",
       "visual_tone": 4,
-      "citation_rank": 19,
+      "citation_rank": 17,
       "selected": true,
       "selection_reasons": [
         "top_cited_compact_team"
@@ -493,7 +495,7 @@
       "venue_display": "ICLR, 2026",
       "venue_short": "ICLR",
       "year": 2026,
-      "citations": 187,
+      "citations": 189,
       "metadata": [
         {
           "key": "publication_date",
@@ -549,7 +551,7 @@
       "venue_display": "Seed Technical Reports, 2026",
       "venue_short": "Seed Technical Rep",
       "year": 2026,
-      "citations": 94,
+      "citations": 97,
       "metadata": [
         {
           "key": "publication_date",
@@ -579,7 +581,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 1,
-      "citation_rank": 34,
+      "citation_rank": 33,
       "selected": false,
       "selection_reasons": []
     },
@@ -658,7 +660,7 @@
       "venue_display": "ECCV, 2026",
       "venue_short": "ECCV",
       "year": 2026,
-      "citations": 70,
+      "citations": 71,
       "metadata": [
         {
           "key": "publication_date",
@@ -816,7 +818,7 @@
       "venue_display": "arXiv preprint arXiv:2605.10912, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 67,
+      "citations": 68,
       "metadata": [
         {
           "key": "publication_date",
@@ -1011,7 +1013,7 @@
       "venue_display": "CVPR, 2026",
       "venue_short": "CVPR",
       "year": 2026,
-      "citations": 60,
+      "citations": 62,
       "metadata": [
         {
           "key": "publication_date",
@@ -1042,7 +1044,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 44,
+      "citation_rank": 45,
       "selected": false,
       "selection_reasons": []
     },
@@ -1112,7 +1114,7 @@
       "venue_display": "CVPR, 2026",
       "venue_short": "CVPR",
       "year": 2026,
-      "citations": 45,
+      "citations": 49,
       "metadata": [
         {
           "key": "publication_date",
@@ -1143,7 +1145,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 51,
+      "citation_rank": 50,
       "selected": false,
       "selection_reasons": []
     },
@@ -1169,7 +1171,7 @@
       "venue_display": "ByteDance Seed Technical Report, 2026",
       "venue_short": "Technical Report",
       "year": 2026,
-      "citations": 38,
+      "citations": 42,
       "metadata": [
         {
           "key": "publication_date",
@@ -1196,7 +1198,7 @@
       ],
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:LgRImbQfgY4C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7993142557887822987,18186726621755682392,7497059010497089600,6297946325749428112",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7993142557887822987,18186726621755682392,6297946325749428112,7497059010497089600",
         "paper": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf"
       },
       "repo": "",
@@ -1204,13 +1206,13 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 55,
+      "citation_rank": 53,
       "selected": false,
       "selection_reasons": []
     },
     {
       "scholar_id": "vi3W-m8AAAAJ:ZuybSZzF8UAC",
-      "title": "OPT-BENCH: Evaluating LLM Agent on Large-Scale Search Spaces Optimization Problems",
+      "title": "OPT-BENCH: Evaluating the Iterative Self-Optimization of LLM Agents in Large-Scale Search Spaces",
       "short_title": "OPT-BENCH",
       "authors": [
         {
@@ -1238,14 +1240,14 @@
         {
           "name": "Haodong Duan",
           "is_self": true,
-          "roles": [
-            "corresponding"
-          ]
+          "roles": []
         },
         {
           "name": "Qingwen Liu",
           "is_self": false,
-          "roles": []
+          "roles": [
+            "corresponding"
+          ]
         },
         {
           "name": "Kai Chen",
@@ -1260,11 +1262,11 @@
       "author_annotations_suppressed": false,
       "corresponding_fallback": false,
       "corresponding_fallback_author": "",
-      "venue": "ACL Findings, 2026",
+      "venue": "ACL Findings",
       "venue_display": "ACL Findings, 2026",
       "venue_short": "ACL",
       "year": 2026,
-      "citations": 18,
+      "citations": 19,
       "metadata": [
         {
           "key": "publication_date",
@@ -1282,20 +1284,131 @@
       "detail_metadata_available": true,
       "topics": [
         "Agentic Systems",
-        "Scientific Reasoning",
-        "LLM Evaluation"
+        "LLM Evaluation",
+        "Benchmark Design"
       ],
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:ZuybSZzF8UAC",
         "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1134890120116902745,9347039678117168154",
-        "paper": "https://arxiv.org/abs/2506.10764"
+        "paper": "https://aclanthology.org/2026.findings-acl.1417/"
       },
       "repo": "",
       "repo_label": "",
       "github": {},
       "thumbnail": "",
-      "visual_tone": 4,
+      "visual_tone": 5,
       "citation_rank": 64,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:AvfA0Oy_GE0C",
+      "title": "Forge: Quality-Aware Reinforcement Learning for NP-Hard Optimization in LLMs",
+      "short_title": "Forge",
+      "authors": [
+        {
+          "name": "Xiaozhe Li",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Xinyu Fang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shengyuan Ding",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yang Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Linyang Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Qingwen Liu",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Kai Chen",
+          "is_self": false,
+          "roles": []
+        }
+      ],
+      "author_count": 8,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "ACL Findings",
+      "venue_display": "ACL Findings, 2026",
+      "venue_short": "ACL",
+      "year": 2026,
+      "citations": 18,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/10/18"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "ACL Findings, 2026"
+        }
+      ],
+      "description": "Large Language Models (LLMs) have shown strong reasoning capabilities, with models like OpenAI's O-series and DeepSeek R1 excelling at tasks such as mathematics, coding, logic, and puzzles through Reinforcement Learning with Verifiable Rewards (RLVR). However, their ability to solve more complex optimization problems - particularly NP-hard tasks - remains underexplored. To bridge this gap, we propose NP-ENGINE, the first comprehensive framework for training and evaluating LLMs on NP-hard problems. NP-ENGINE covers 10 tasks across five domains, each equipped with (i) a controllable instance generator, (ii) a rule-based verifier, and (iii) a heuristic solver that provides approximate optimal solutions as ground truth. This generator-verifier-heuristic pipeline enables scalable and verifiable RLVR training under hierarchical difficulties. We also introduce NP-BENCH, a benchmark derived from NP-ENGINE-DATA, specifically designed to evaluate LLMs' ability to tackle NP-hard level reasoning problems, focusing not only on feasibility but also on solution quality. Additionally, we present QWEN2.5-7B-NP, a model trained via zero-RLVR with curriculum learning on Qwen2.5-7B-Instruct, which significantly outperforms GPT-4o on NP-BENCH and achieves SOTA performance with the same model size. Beyond in-domain tasks, we demonstrate that RLVR training on NP-ENGINE-DATA enables strong out-of-domain (OOD) generalization to reasoning tasks (logic, puzzles, math, and knowledge), as well as non-reasoning tasks such as instruction following. We also observe a scaling trend: increasing task diversity improves OOD …",
+      "summary": "Large Language Models (LLMs) have shown strong reasoning capabilities, with models like OpenAI's O-series and DeepSeek R1 excelling at tasks such as mathematics, coding, logic, and puzzles through Reinforcement Learning with Verifiable Rewards (RLVR).",
+      "detail_metadata_available": true,
+      "topics": [
+        "Scientific Reasoning",
+        "Reinforcement Learning",
+        "Foundation Models"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:AvfA0Oy_GE0C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10003552087068751123,13745820962982966196",
+        "paper": "https://aclanthology.org/2026.findings-acl.1413/",
+        "code": "https://github.com/OliverLeeXZ/NP-Engine"
+      },
+      "repo": "OliverLeeXZ/NP-Engine",
+      "repo_label": "",
+      "github": {
+        "name": "NP-Engine",
+        "full_name": "OliverLeeXZ/NP-Engine",
+        "url": "https://github.com/OliverLeeXZ/NP-Engine",
+        "description": "[ACL 2026] Official implement on 'Forge: Quality-Aware Reinforcement Learning for NP-Hard Optimization in LLMs'",
+        "stars": 15,
+        "stars_display": "15",
+        "forks": 0,
+        "forks_display": "0",
+        "watchers": 0,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-10-13T15:01:27Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 1,
+      "citation_rank": 65,
       "selected": false,
       "selection_reasons": []
     },
@@ -1420,96 +1533,6 @@
       },
       "thumbnail": "",
       "visual_tone": 1,
-      "citation_rank": 65,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:AvfA0Oy_GE0C",
-      "title": "Np-engine: Empowering optimization reasoning in large language models with verifiable synthetic np problems",
-      "short_title": "Np-engine",
-      "authors": [
-        {
-          "name": "Xiaozhe Li",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Xinyu Fang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shengyuan Ding",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Linyang Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Qingwen Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Kai Chen",
-          "is_self": false,
-          "roles": []
-        }
-      ],
-      "author_count": 7,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": false,
-      "corresponding_fallback_author": "",
-      "venue": "ACL Findings, 2026",
-      "venue_display": "ACL Findings, 2026",
-      "venue_short": "ACL",
-      "year": 2026,
-      "citations": 17,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/10/18"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "ACL Findings, 2026"
-        }
-      ],
-      "description": "Large Language Models (LLMs) have shown strong reasoning capabilities, with models like OpenAI's O-series and DeepSeek R1 excelling at tasks such as mathematics, coding, logic, and puzzles through Reinforcement Learning with Verifiable Rewards (RLVR). However, their ability to solve more complex optimization problems - particularly NP-hard tasks - remains underexplored. To bridge this gap, we propose NP-ENGINE, the first comprehensive framework for training and evaluating LLMs on NP-hard problems. NP-ENGINE covers 10 tasks across five domains, each equipped with (i) a controllable instance generator, (ii) a rule-based verifier, and (iii) a heuristic solver that provides approximate optimal solutions as ground truth. This generator-verifier-heuristic pipeline enables scalable and verifiable RLVR training under hierarchical difficulties. We also introduce NP-BENCH, a benchmark derived from NP-ENGINE-DATA, specifically designed to evaluate LLMs' ability to tackle NP-hard level reasoning problems, focusing not only on feasibility but also on solution quality. Additionally, we present QWEN2.5-7B-NP, a model trained via zero-RLVR with curriculum learning on Qwen2.5-7B-Instruct, which significantly outperforms GPT-4o on NP-BENCH and achieves SOTA performance with the same model size. Beyond in-domain tasks, we demonstrate that RLVR training on NP-ENGINE-DATA enables strong out-of-domain (OOD) generalization to reasoning tasks (logic, puzzles, math, and knowledge), as well as non-reasoning tasks such as instruction following. We also observe a scaling trend: increasing task diversity improves OOD …",
-      "summary": "Large Language Models (LLMs) have shown strong reasoning capabilities, with models like OpenAI's O-series and DeepSeek R1 excelling at tasks such as mathematics, coding, logic, and puzzles through Reinforcement Learning with Verifiable Rewards (RLVR).",
-      "detail_metadata_available": true,
-      "topics": [
-        "Scientific Reasoning",
-        "Foundation Models"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:AvfA0Oy_GE0C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10003552087068751123,13745820962982966196",
-        "paper": "https://arxiv.org/abs/2510.16476"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 4,
       "citation_rank": 66,
       "selected": false,
       "selection_reasons": []
@@ -1600,7 +1623,7 @@
       "venue_display": "CVPR, 2026",
       "venue_short": "CVPR",
       "year": 2026,
-      "citations": 14,
+      "citations": 15,
       "metadata": [
         {
           "key": "publication_date",
@@ -1632,107 +1655,6 @@
       "thumbnail": "",
       "visual_tone": 3,
       "citation_rank": 67,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:olpn-zPbct0C",
-      "title": "Affordance Benchmark for MLLMs",
-      "short_title": "ABFM",
-      "authors": [
-        {
-          "name": "Junying Wang",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Wenzhe Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yalun Wu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yingji Liang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yijin Guo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chunyi Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Zicheng Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Guangtao Zhai",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 9,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Guangtao Zhai",
-      "venue": "ICASSP",
-      "venue_display": "ICASSP, 2026",
-      "venue_short": "ICASSP",
-      "year": 2026,
-      "citations": 12,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/6/1"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "arXiv preprint arXiv:2506.00893"
-        }
-      ],
-      "description": "Affordance theory suggests that environments inherently provide action possibilities shaping perception and behavior. While Multimodal Large Language Models (MLLMs) achieve strong performance in vision-language tasks, their ability to perceive affordance, which is crucial for intuitive and safe interactions, remains underexplored. To address this, we introduce A4Bench, a novel benchmark designed to evaluate the affordance perception abilities of MLLMs across two dimensions: 1) Constitutive Affordance, assessing understanding of inherent object properties through 1,282 question-answer pairs spanning nine sub-disciplines, and 2) Transformative Affordance, probing dynamic and contextual nuances (e.g., misleading, time-dependent, cultural, or individual-specific affordance) with 718 challenging question-answer pairs. We evaluate 17 MLLMs (nine proprietary and eight open-source) and compare them to …",
-      "summary": "Affordance theory suggests that environments inherently provide action possibilities shaping perception and behavior.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Spatial Reasoning",
-        "Multimodal Evaluation",
-        "Benchmark Design"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:olpn-zPbct0C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13458102313669511242",
-        "paper": "https://ieeexplore.ieee.org/document/11464994"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 3,
-      "citation_rank": 69,
       "selected": false,
       "selection_reasons": []
     },
@@ -2042,7 +1964,7 @@
       "venue_display": "Technical Report, arXiv preprint arXiv:2606.31651, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 12,
+      "citations": 14,
       "metadata": [
         {
           "key": "publication_date",
@@ -2072,6 +1994,107 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
+      "citation_rank": 68,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:olpn-zPbct0C",
+      "title": "Affordance Benchmark for MLLMs",
+      "short_title": "ABFM",
+      "authors": [
+        {
+          "name": "Junying Wang",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Wenzhe Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yalun Wu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yingji Liang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yijin Guo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chunyi Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Zicheng Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Guangtao Zhai",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 9,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": true,
+      "corresponding_fallback_author": "Guangtao Zhai",
+      "venue": "ICASSP",
+      "venue_display": "ICASSP, 2026",
+      "venue_short": "ICASSP",
+      "year": 2026,
+      "citations": 13,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/6/1"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "arXiv preprint arXiv:2506.00893"
+        }
+      ],
+      "description": "Affordance theory suggests that environments inherently provide action possibilities shaping perception and behavior. While Multimodal Large Language Models (MLLMs) achieve strong performance in vision-language tasks, their ability to perceive affordance, which is crucial for intuitive and safe interactions, remains underexplored. To address this, we introduce A4Bench, a novel benchmark designed to evaluate the affordance perception abilities of MLLMs across two dimensions: 1) Constitutive Affordance, assessing understanding of inherent object properties through 1,282 question-answer pairs spanning nine sub-disciplines, and 2) Transformative Affordance, probing dynamic and contextual nuances (e.g., misleading, time-dependent, cultural, or individual-specific affordance) with 718 challenging question-answer pairs. We evaluate 17 MLLMs (nine proprietary and eight open-source) and compare them to …",
+      "summary": "Affordance theory suggests that environments inherently provide action possibilities shaping perception and behavior.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Spatial Reasoning",
+        "Multimodal Evaluation",
+        "Benchmark Design"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:olpn-zPbct0C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13458102313669511242",
+        "paper": "https://ieeexplore.ieee.org/document/11464994"
+      },
+      "repo": "",
+      "repo_label": "",
+      "github": {},
+      "thumbnail": "",
+      "visual_tone": 3,
       "citation_rank": 70,
       "selected": false,
       "selection_reasons": []
@@ -2263,7 +2286,7 @@
       "venue_display": "arXiv preprint arXiv:2604.01569, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 9,
+      "citations": 11,
       "metadata": [
         {
           "key": "publication_date",
@@ -2294,7 +2317,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 5,
-      "citation_rank": 75,
+      "citation_rank": 73,
       "selected": false,
       "selection_reasons": []
     },
@@ -2307,13 +2330,16 @@
           "name": "Aaron Branson Cigres Li",
           "is_self": false,
           "roles": [
-            "first"
+            "first",
+            "equal"
           ]
         },
         {
           "name": "Zhaowei Wang",
           "is_self": false,
-          "roles": []
+          "roles": [
+            "equal"
+          ]
         },
         {
           "name": "Yu Zhao",
@@ -2375,11 +2401,11 @@
       "author_annotations_suppressed": false,
       "corresponding_fallback": true,
       "corresponding_fallback_author": "Yangqiu Song",
-      "venue": "EMNLP, 2026",
+      "venue": "EMNLP",
       "venue_display": "EMNLP, 2026",
       "venue_short": "EMNLP",
       "year": 2026,
-      "citations": 6,
+      "citations": 9,
       "metadata": [
         {
           "key": "publication_date",
@@ -2403,14 +2429,753 @@
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:cWzG1nlazyYC",
         "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13954369611626287509,9131406200074637213",
-        "paper": "https://arxiv.org/abs/2605.27243"
+        "paper": "https://aclanthology.org/2026.emnlp-main.1264/",
+        "code": "https://github.com/HKUST-KnowComp/MMRetHead"
       },
-      "repo": "",
+      "repo": "HKUST-KnowComp/MMRetHead",
       "repo_label": "",
-      "github": {},
+      "github": {
+        "name": "MMRetHead",
+        "full_name": "HKUST-KnowComp/MMRetHead",
+        "url": "https://github.com/HKUST-KnowComp/MMRetHead",
+        "description": "Official code release for the paper: Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models",
+        "stars": 5,
+        "stars_display": "5",
+        "forks": 0,
+        "forks_display": "0",
+        "watchers": 0,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-11-17T08:58:12Z",
+        "source": "github_api"
+      },
       "thumbnail": "",
       "visual_tone": 4,
       "citation_rank": 76,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:umqufdRvDiIC",
+      "title": "Project Imaging-X: A Survey of 1000+ Open-Access Medical Imaging Datasets for Foundation Model Development",
+      "short_title": "Project Imaging-X",
+      "authors": [
+        {
+          "name": "Zhongying Deng",
+          "is_self": false,
+          "roles": [
+            "first",
+            "equal"
+          ]
+        },
+        {
+          "name": "Cheng Tang",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Ziyan Huang",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Jiashi Lin",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Ying Chen",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Junzhi Ning",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Chenglong Ma",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Jiyao Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wei Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yinghao Zhu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shujian Gao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yanyan Huang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Sibo Ju",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yanzhou Su",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Pengcheng Chen",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wenhao Tang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Tianbin Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haoyu Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuanfeng Ji",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Hui Sun",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shaobo Min",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Liang Peng",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Feilong Tang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haochen Xue",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Rulin Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chaoyang Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wenjie Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shaohao Rui",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Weijie Ma",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xingyue Zhao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yibin Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Kun Yuan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhaohui Lu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shujun Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jinjie Wei",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Lihao Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Dingkang Yang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Lin Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yulong Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haolin Yang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yiqing Shen",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Lequan Yu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaowei Hu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yun Gu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yicheng Wu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Benyou Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Minghui Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Angelica I. Aviles-Rivero",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Qi Gao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Hongming Shan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoyu Ren",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Fang Yan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Hongyu Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Maosong Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shanshan Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Bin Fu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaomeng Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhi Hou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chunfeng Song",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Lei Bai",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuan Cheng",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuandong Pu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiang Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wenhai Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Hao Chen",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaxin Zhuang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Songyang Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Huiguang He",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Mengzhang Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Bohan Zhuang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhian Bai",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Rongshan Yu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Liansheng Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yukun Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaosong Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xin Guo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Guanbin Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiangru Lin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Dakai Jin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Mianxin Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wenlong Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Qi Qin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Conghui He",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuqiang Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Ye Luo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Nanqing Dong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jie Xu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wenqi Shao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Bo Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Qiujuan Yan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yihao Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhi Lu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuewen Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zongwei Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jianming Liang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shixiang Tang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Qi Duan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Dongzhan Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chen Jiang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuyin Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yanwu Xu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiancheng Yang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Shaoting Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaohong Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Siqi Luo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yi Xin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chaoyu Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haochen Wen",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xin Chen",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Alejandro Lozano",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Min Woo Sun",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhui Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yue Yao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoxiao Sun",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Serena Yeung-Levy",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xia Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jing Ke",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chunhui Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zongyuan Ge",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Ming Hu",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Jin Ye",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Zhifeng Li",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Yirong Chen",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Yu Qiao",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Junjun He",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 126,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "arXiv preprint arXiv:2603.27460",
+      "venue_display": "arXiv preprint arXiv:2603.27460, 2026",
+      "venue_short": "arXiv",
+      "year": 2026,
+      "citations": 6,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2026/3/29"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "arXiv preprint arXiv:2603.27460"
+        }
+      ],
+      "description": "Foundation models have demonstrated remarkable success across diverse domains and tasks, primarily due to the thrive of large-scale, diverse, and high-quality datasets. However, in the field of medical imaging, the curation and assembling of such medical datasets are highly challenging due to the reliance on clinical expertise and strict ethical and privacy constraints, resulting in a scarcity of large-scale unified medical datasets and hindering the development of powerful medical foundation models. In this work, we present the largest survey to date of medical image datasets, covering over 1,000 open-access datasets with a systematic catalog of their modalities, tasks, anatomies, annotations, limitations, and potential for integration. Our analysis exposes a landscape that is modest in scale, fragmented across narrowly scoped tasks, and unevenly distributed across organs and modalities, which in turn limits the utility of existing medical image datasets for developing versatile and robust medical foundation models. To turn fragmentation into scale, we propose a metadata-driven fusion paradigm (MDFP) that integrates public datasets with shared modalities or tasks, thereby transforming multiple small data silos into larger, more coherent resources. Building on MDFP, we release an interactive discovery portal that enables end-to-end, automated medical image dataset integration, and compile all surveyed datasets into a unified, structured table that clearly summarizes their key characteristics and provides reference links, offering the community an accessible and comprehensive repository. By charting the current terrain and offering a principled …",
+      "summary": "Foundation models have demonstrated remarkable success across diverse domains and tasks, primarily due to the thrive of large-scale, diverse, and high-quality datasets.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Medical AI",
+        "Benchmark Design",
+        "Data-Centric Learning"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:umqufdRvDiIC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13707213097447644462",
+        "paper": "https://arxiv.org/abs/2603.27460",
+        "code": "https://github.com/uni-medical/Project-Imaging-X"
+      },
+      "repo": "uni-medical/Project-Imaging-X",
+      "repo_label": "",
+      "github": {
+        "name": "Project-Imaging-X",
+        "full_name": "uni-medical/Project-Imaging-X",
+        "url": "https://github.com/uni-medical/Project-Imaging-X",
+        "description": "Project Imaging-X: A Survey of 1000+ Open-Access Medical Imaging Datasets for Foundation Model Development",
+        "stars": 502,
+        "stars_display": "502",
+        "forks": 43,
+        "forks_display": "43",
+        "watchers": 5,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-11-28T04:15:06Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 2,
+      "citation_rank": 77,
       "selected": false,
       "selection_reasons": []
     },
@@ -2795,7 +3560,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
-      "citation_rank": 77,
+      "citation_rank": 78,
       "selected": false,
       "selection_reasons": []
     },
@@ -2920,697 +3685,6 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 1,
-      "citation_rank": 78,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:umqufdRvDiIC",
-      "title": "Project imaging-x: A survey of 1000+ open-access medical imaging datasets for foundation model development",
-      "short_title": "Project imaging-x",
-      "authors": [
-        {
-          "name": "Zhongying Deng",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Cheng Tang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ziyan Huang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiashi Lin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ying Chen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Junzhi Ning",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chenglong Ma",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiyao Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wei Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yinghao Zhu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shujian Gao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yanyan Huang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Sibo Ju",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yanzhou Su",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Pengcheng Chen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wenhao Tang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Tianbin Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haoyu Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuanfeng Ji",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Hui Sun",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shaobo Min",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Liang Peng",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Feilong Tang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haochen Xue",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Rulin Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chaoyang Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wenjie Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shaohao Rui",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Weijie Ma",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xingyue Zhao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yibin Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Kun Yuan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhaohui Lu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shujun Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jinjie Wei",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Lihao Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Dingkang Yang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Lin Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yulong Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haolin Yang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yiqing Shen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Lequan Yu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaowei Hu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yun Gu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yicheng Wu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Benyou Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Minghui Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Angelica I Aviles-Rivero",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Qi Gao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Hongming Shan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaoyu Ren",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Fang Yan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Hongyu Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Maosong Cao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shanshan Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Bin Fu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaomeng Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhi Hou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chunfeng Song",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Lei Bai",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuan Cheng",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuandong Pu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiang Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wenhai Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Hao Chen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiaxin Zhuang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Songyang Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Huiguang He",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Mengzhang Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Bohan Zhuang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhian Bai",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Rongshan Yu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Liansheng Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yukun Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaosong Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xin Guo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Guanbin Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiangru Lin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Dakai Jin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Mianxin Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wenlong Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Qi Qin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Conghui He",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuqiang Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ye Luo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Nanqing Dong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jie Xu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wenqi Shao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Bo Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Qiujuan Yan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yihao Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jun Ma",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhi Lu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuewen Cao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zongwei Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jianming Liang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shixiang Tang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Qi Duan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Dongzhan Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chen Jiang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuyin Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yanwu Xu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiancheng Yang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shaoting Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaohong Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Siqi Luo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yi Xin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chaoyu Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haochen Wen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xin Chen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Alejandro Lozano",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Min Woo Sun",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhui Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yue Yao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaoxiao Sun",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Serena Yeung-Levy",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xia Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jing Ke",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chunhui Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zongyuan Ge",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ming Hu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jin Ye",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhifeng Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yirong Chen",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yu Qiao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Junjun He",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 127,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Junjun He",
-      "venue": "arXiv preprint arXiv:2603.27460",
-      "venue_display": "arXiv preprint arXiv:2603.27460, 2026",
-      "venue_short": "arXiv",
-      "year": 2026,
-      "citations": 5,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2026/3/29"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "arXiv preprint arXiv:2603.27460"
-        }
-      ],
-      "description": "Foundation models have demonstrated remarkable success across diverse domains and tasks, primarily due to the thrive of large-scale, diverse, and high-quality datasets. However, in the field of medical imaging, the curation and assembling of such medical datasets are highly challenging due to the reliance on clinical expertise and strict ethical and privacy constraints, resulting in a scarcity of large-scale unified medical datasets and hindering the development of powerful medical foundation models. In this work, we present the largest survey to date of medical image datasets, covering over 1,000 open-access datasets with a systematic catalog of their modalities, tasks, anatomies, annotations, limitations, and potential for integration. Our analysis exposes a landscape that is modest in scale, fragmented across narrowly scoped tasks, and unevenly distributed across organs and modalities, which in turn limits the utility of existing medical image datasets for developing versatile and robust medical foundation models. To turn fragmentation into scale, we propose a metadata-driven fusion paradigm (MDFP) that integrates public datasets with shared modalities or tasks, thereby transforming multiple small data silos into larger, more coherent resources. Building on MDFP, we release an interactive discovery portal that enables end-to-end, automated medical image dataset integration, and compile all surveyed datasets into a unified, structured table that clearly summarizes their key characteristics and provides reference links, offering the community an accessible and comprehensive repository. By charting the current terrain and offering a principled …",
-      "summary": "Foundation models have demonstrated remarkable success across diverse domains and tasks, primarily due to the thrive of large-scale, diverse, and high-quality datasets.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Medical AI",
-        "Benchmark Design",
-        "Data-Centric Learning"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:umqufdRvDiIC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13707213097447644462",
-        "paper": "https://arxiv.org/abs/2603.27460"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 4,
       "citation_rank": 79,
       "selected": false,
       "selection_reasons": []
@@ -3746,7 +3820,7 @@
       "venue_display": "CVPR, 2026",
       "venue_short": "CVPR",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "metadata": [
         {
           "key": "publication_date",
@@ -3777,7 +3851,107 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
-      "citation_rank": 83,
+      "citation_rank": 81,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:r_AWSJRzSzQC",
+      "title": "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games",
+      "short_title": "BTCO",
+      "authors": [
+        {
+          "name": "Shengyuan Ding",
+          "is_self": false,
+          "roles": [
+            "first",
+            "equal"
+          ]
+        },
+        {
+          "name": "Xilin Wei",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Xinyu Fang",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Dahua Lin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaqi Wang",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Yuhang Zang",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 7,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "EMNLP",
+      "venue_display": "EMNLP, 2026",
+      "venue_short": "EMNLP",
+      "year": 2026,
+      "citations": 2,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2026/6/17"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "EMNLP, 2026"
+        }
+      ],
+      "description": "Deploying multimodal foundation models as closed-loop policies increasingly requires conditioning actions on observations that are no longer visible. However, existing benchmarks either expose the full state, conflate hidden-state reconstruction with other agent skills, or test recall only after an episode has ended. We introduce RNG-Bench (Reconstructive Non-Markov Games), a benchmark suite designed to isolate a base model's ability to reconstruct past observations and act on them during multi-step interaction. RNG-Bench includes two complementary games: Matching Pairs, where card identities briefly revealed at specific locations must later be recalled, and 3D Maze, where egocentric views must be integrated into a spatial map. Both games are evaluated under a unified harness with three controlled difficulty axes: grid size, visual pattern, and observation modality. The benchmark further introduces a head-to-head duel protocol to control for instance-level variance and a Memory Gap metric that disentangles forgetting from poor action selection. The hardest configurations require contexts of roughly 128K tokens and 350 image inputs per episode, and remain far from saturated by frontier MLLMs. Memory Gap analysis shows that most residual errors stem from forgetting earlier observations rather than from suboptimal decision making. Finally, fine-tuning Qwen3.5-9B on optimal-policy rollouts and filtered model demonstrations improves performance on RNG-Bench and transfers to existing benchmarks without degrading general multimodal capability.",
+      "summary": "Deploying multimodal foundation models as closed-loop policies increasingly requires conditioning actions on observations that are no longer visible.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Agentic Systems",
+        "Multimodal Evaluation",
+        "LLM Evaluation"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:r_AWSJRzSzQC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1861852653175783992",
+        "paper": "https://aclanthology.org/2026.emnlp-main.1587/"
+      },
+      "repo": "",
+      "repo_label": "",
+      "github": {},
+      "thumbnail": "",
+      "visual_tone": 1,
+      "citation_rank": 84,
       "selected": false,
       "selection_reasons": []
     },
@@ -3873,7 +4047,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 84,
+      "citation_rank": 85,
       "selected": false,
       "selection_reasons": []
     },
@@ -3989,182 +4163,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 5,
-      "citation_rank": 85,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:r_AWSJRzSzQC",
-      "title": "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games",
-      "short_title": "BTCO",
-      "authors": [
-        {
-          "name": "Shengyuan Ding",
-          "is_self": false,
-          "roles": [
-            "first",
-            "equal"
-          ]
-        },
-        {
-          "name": "Xilin Wei",
-          "is_self": false,
-          "roles": [
-            "equal"
-          ]
-        },
-        {
-          "name": "Xinyu Fang",
-          "is_self": false,
-          "roles": [
-            "equal"
-          ]
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Dahua Lin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiaqi Wang",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Yuhang Zang",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 7,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": false,
-      "corresponding_fallback_author": "",
-      "venue": "EMNLP, 2026",
-      "venue_display": "EMNLP, 2026",
-      "venue_short": "EMNLP",
-      "year": 2026,
-      "citations": 1,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2026/6/17"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "EMNLP, 2026"
-        }
-      ],
-      "description": "Deploying multimodal foundation models as closed-loop policies increasingly requires conditioning actions on observations that are no longer visible. However, existing benchmarks either expose the full state, conflate hidden-state reconstruction with other agent skills, or test recall only after an episode has ended. We introduce RNG-Bench (Reconstructive Non-Markov Games), a benchmark suite designed to isolate a base model's ability to reconstruct past observations and act on them during multi-step interaction. RNG-Bench includes two complementary games: Matching Pairs, where card identities briefly revealed at specific locations must later be recalled, and 3D Maze, where egocentric views must be integrated into a spatial map. Both games are evaluated under a unified harness with three controlled difficulty axes: grid size, visual pattern, and observation modality. The benchmark further introduces a head-to-head duel protocol to control for instance-level variance and a Memory Gap metric that disentangles forgetting from poor action selection. The hardest configurations require contexts of roughly 128K tokens and 350 image inputs per episode, and remain far from saturated by frontier MLLMs. Memory Gap analysis shows that most residual errors stem from forgetting earlier observations rather than from suboptimal decision making. Finally, fine-tuning Qwen3.5-9B on optimal-policy rollouts and filtered model demonstrations improves performance on RNG-Bench and transfers to existing benchmarks without degrading general multimodal capability.",
-      "summary": "Deploying multimodal foundation models as closed-loop policies increasingly requires conditioning actions on observations that are no longer visible.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Agentic Systems",
-        "Multimodal Evaluation",
-        "LLM Evaluation"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:r_AWSJRzSzQC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1861852653175783992",
-        "paper": "https://arxiv.org/abs/2606.19338"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 1,
-      "citation_rank": 87,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:6yz0xqPARnAC",
-      "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
-      "short_title": "PixelBench",
-      "authors": [
-        {
-          "name": "Haoquan Zhang",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Feiyang Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Juanxi Tian",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wanhua Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Weiyang Liu",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 6,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Weiyang Liu",
-      "venue": "arXiv preprint arXiv:2611.02540",
-      "venue_display": "arXiv preprint arXiv:2611.02540, 2026",
-      "venue_short": "arXiv",
-      "year": 2026,
-      "citations": 0,
-      "metadata": [],
-      "description": "",
-      "summary": "",
-      "detail_metadata_available": false,
-      "topics": [
-        "Multimodal Evaluation",
-        "LLM Evaluation",
-        "Benchmark Design"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:6yz0xqPARnAC",
-        "citations": "https://scholar.google.com",
-        "paper": "https://arxiv.org/abs/2611.02540"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 3,
-      "citation_rank": 88,
+      "citation_rank": 86,
       "selected": false,
       "selection_reasons": []
     },
@@ -4244,7 +4243,7 @@
       "venue_display": "arXiv preprint arXiv:2609.15683, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 0,
+      "citations": 1,
       "metadata": [
         {
           "key": "publication_date",
@@ -4267,7 +4266,7 @@
       ],
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:lvd772isFD0C",
-        "citations": "https://scholar.google.com",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14873543367261059729",
         "paper": "https://arxiv.org/abs/2609.15683"
       },
       "repo": "",
@@ -4275,7 +4274,196 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
+      "citation_rank": 88,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:6yz0xqPARnAC",
+      "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
+      "short_title": "PixelBench",
+      "authors": [
+        {
+          "name": "Haoquan Zhang",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Feiyang Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Juanxi Tian",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wanhua Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Weiyang Liu",
+          "is_self": false,
+          "roles": []
+        }
+      ],
+      "author_count": 6,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "arXiv preprint arXiv:2611.02540",
+      "venue_display": "arXiv preprint arXiv:2611.02540, 2026",
+      "venue_short": "arXiv",
+      "year": 2026,
+      "citations": 0,
+      "metadata": [],
+      "description": "",
+      "summary": "",
+      "detail_metadata_available": false,
+      "topics": [
+        "Multimodal Evaluation",
+        "LLM Evaluation",
+        "Benchmark Design"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:6yz0xqPARnAC",
+        "citations": "https://scholar.google.com",
+        "paper": "https://arxiv.org/abs/2611.02540",
+        "code": "https://github.com/HaoquanZhang/PixelBench"
+      },
+      "repo": "HaoquanZhang/PixelBench",
+      "repo_label": "",
+      "github": {
+        "name": "PixelBench",
+        "full_name": "HaoquanZhang/PixelBench",
+        "url": "https://github.com/HaoquanZhang/PixelBench",
+        "description": "Official Implementation of PixelBench and Pixel Reconstruction Tuning",
+        "stars": 20,
+        "stars_display": "20",
+        "forks": 2,
+        "forks_display": "2",
+        "watchers": 0,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-11-29T08:25:10Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 3,
       "citation_rank": 89,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:NyGDZy8z5eUC",
+      "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use",
+      "short_title": "Visual-RFT++",
+      "authors": [
+        {
+          "name": "Ziyu Liu",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Zeyi Sun",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoyi Dong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Dahua Lin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaqi Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Zang",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 8,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "venue_display": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026",
+      "venue_short": "IEEE TPAMI",
+      "year": 2026,
+      "citations": 0,
+      "metadata": [],
+      "description": "",
+      "summary": "",
+      "detail_metadata_available": false,
+      "topics": [
+        "Reinforcement Learning",
+        "Visual Reasoning"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:NyGDZy8z5eUC",
+        "citations": "https://scholar.google.com",
+        "paper": "https://doi.org/10.1109/TPAMI.2026.3757374",
+        "code": "https://github.com/Liuziyu77/Visual-RFT"
+      },
+      "repo": "Liuziyu77/Visual-RFT",
+      "repo_label": "",
+      "github": {
+        "name": "Visual-RFT",
+        "full_name": "Liuziyu77/Visual-RFT",
+        "url": "https://github.com/Liuziyu77/Visual-RFT",
+        "description": "Official repository of 'Visual-RFT: Visual Reinforcement Fine-Tuning' & 'Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning'’",
+        "stars": 2281,
+        "stars_display": "2,281",
+        "forks": 111,
+        "forks_display": "111",
+        "watchers": 13,
+        "language": "Jupyter Notebook",
+        "topics": [],
+        "updated_at": "2026-11-27T04:01:41Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 3,
+      "citation_rank": 90,
       "selected": false,
       "selection_reasons": []
     },
@@ -4605,7 +4793,7 @@
       "venue_display": "arXiv preprint arXiv:2508.18265, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 2023,
+      "citations": 2144,
       "metadata": [
         {
           "key": "publication_date",
@@ -4705,7 +4893,7 @@
       "venue_display": "IEEE/CVF International Conference on Computer Vision (ICCV), 2025",
       "venue_short": "ICCV",
       "year": 2025,
-      "citations": 673,
+      "citations": 687,
       "metadata": [
         {
           "key": "publication_date",
@@ -4739,14 +4927,14 @@
         "full_name": "Liuziyu77/Visual-RFT",
         "url": "https://github.com/Liuziyu77/Visual-RFT",
         "description": "Official repository of 'Visual-RFT: Visual Reinforcement Fine-Tuning' & 'Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning'’",
-        "stars": 2283,
-        "stars_display": "2,283",
+        "stars": 2281,
+        "stars_display": "2,281",
         "forks": 111,
         "forks_display": "111",
         "watchers": 13,
         "language": "Jupyter Notebook",
         "topics": [],
-        "updated_at": "2026-11-19T06:35:22Z",
+        "updated_at": "2026-11-27T04:01:41Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/visual-rft.webp",
@@ -4853,7 +5041,7 @@
       "venue_display": "CVPR, 2025",
       "venue_short": "CVPR",
       "year": 2025,
-      "citations": 220,
+      "citations": 242,
       "metadata": [
         {
           "key": "publication_date",
@@ -4910,7 +5098,7 @@
       "venue_display": "Technical report, Technical report, Bytedance, 2025. URL https://lf3-static …",
       "venue_short": "Technical report",
       "year": 2025,
-      "citations": 196,
+      "citations": 208,
       "metadata": [
         {
           "key": "publication_date",
@@ -5356,7 +5544,7 @@
       "venue_display": "arXiv preprint arXiv:2508.15763, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 132,
+      "citations": 134,
       "metadata": [
         {
           "key": "publication_date",
@@ -5484,7 +5672,7 @@
       "venue_display": "NeurIPS D&B Oral, 2025",
       "venue_short": "NeurIPS",
       "year": 2025,
-      "citations": 112,
+      "citations": 113,
       "metadata": [
         {
           "key": "publication_date",
@@ -5708,7 +5896,7 @@
       "venue_display": "ACL Findings, 2025",
       "venue_short": "ACL",
       "year": 2025,
-      "citations": 86,
+      "citations": 90,
       "metadata": [
         {
           "key": "publication_date",
@@ -5739,122 +5927,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 37,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:pyW8ca7W8N0C",
-      "title": "VideoRoPE: What Makes for Good Video Rotary Position Embedding?",
-      "short_title": "VideoRoPE",
-      "authors": [
-        {
-          "name": "Xilin Wei",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Xiaoran Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhang Zang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaoyi Dong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Pan Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhang Cao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jian Tong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Qipeng Guo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiaqi Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xipeng Qiu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Dahua Lin",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 12,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Dahua Lin",
-      "venue": "ICML Oral, 2025",
-      "venue_display": "ICML Oral, 2025",
-      "venue_short": "ICML Oral",
-      "year": 2025,
-      "citations": 85,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/2/7"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "ICML Oral, 2025"
-        }
-      ],
-      "description": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge. This work first introduces a comprehensive analysis that identifies four key characteristics essential for the effective adaptation of RoPE to video, which have not been fully considered in prior work. As part of our analysis, we introduce a challenging V-NIAH-D (Visual Needle-In-A-Haystack with Distractors) task, which adds periodic distractors into V-NIAH. The V-NIAH-D task demonstrates that previous RoPE variants, lacking appropriate temporal dimension allocation, are easily misled by distractors. Based on our analysis, we introduce \\textbf{VideoRoPE}, with a \\textit{3D structure} designed to preserve spatio-temporal relationships. VideoRoPE features \\textit{low-frequency temporal allocation} to mitigate periodic oscillations, a \\textit{diagonal layout} to maintain spatial symmetry, and \\textit{adjustable temporal spacing} to decouple temporal and spatial indexing. VideoRoPE consistently surpasses previous RoPE variants, across diverse downstream tasks such as long video retrieval, video understanding, and video hallucination. Our code will be available at \\href{https://github.com/Wiselnn570/VideoRoPE}{https://github.com/Wiselnn570/VideoRoPE}.",
-      "summary": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Long-Context Modeling",
-        "Video Understanding"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:pyW8ca7W8N0C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4952939055477709559,4733313601064898879",
-        "paper": "https://arxiv.org/abs/2502.05173"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 1,
-      "citation_rank": 38,
+      "citation_rank": 36,
       "selected": false,
       "selection_reasons": []
     },
@@ -6124,7 +6197,7 @@
       "venue_display": "Science China Information Sciences, 2025 68 (12), 221301",
       "venue_short": "Science China Info",
       "year": 2025,
-      "citations": 84,
+      "citations": 89,
       "metadata": [
         {
           "key": "publication_date",
@@ -6175,6 +6248,121 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
+      "citation_rank": 37,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:pyW8ca7W8N0C",
+      "title": "VideoRoPE: What Makes for Good Video Rotary Position Embedding?",
+      "short_title": "VideoRoPE",
+      "authors": [
+        {
+          "name": "Xilin Wei",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Xiaoran Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Zang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoyi Dong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Pan Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jian Tong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Qipeng Guo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaqi Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xipeng Qiu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Dahua Lin",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 12,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": true,
+      "corresponding_fallback_author": "Dahua Lin",
+      "venue": "ICML Oral, 2025",
+      "venue_display": "ICML Oral, 2025",
+      "venue_short": "ICML Oral",
+      "year": 2025,
+      "citations": 86,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/2/7"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "ICML Oral, 2025"
+        }
+      ],
+      "description": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge. This work first introduces a comprehensive analysis that identifies four key characteristics essential for the effective adaptation of RoPE to video, which have not been fully considered in prior work. As part of our analysis, we introduce a challenging V-NIAH-D (Visual Needle-In-A-Haystack with Distractors) task, which adds periodic distractors into V-NIAH. The V-NIAH-D task demonstrates that previous RoPE variants, lacking appropriate temporal dimension allocation, are easily misled by distractors. Based on our analysis, we introduce \\textbf{VideoRoPE}, with a \\textit{3D structure} designed to preserve spatio-temporal relationships. VideoRoPE features \\textit{low-frequency temporal allocation} to mitigate periodic oscillations, a \\textit{diagonal layout} to maintain spatial symmetry, and \\textit{adjustable temporal spacing} to decouple temporal and spatial indexing. VideoRoPE consistently surpasses previous RoPE variants, across diverse downstream tasks such as long video retrieval, video understanding, and video hallucination. Our code will be available at \\href{https://github.com/Wiselnn570/VideoRoPE}{https://github.com/Wiselnn570/VideoRoPE}.",
+      "summary": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Long-Context Modeling",
+        "Video Understanding"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:pyW8ca7W8N0C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4952939055477709559,4733313601064898879",
+        "paper": "https://arxiv.org/abs/2502.05173"
+      },
+      "repo": "",
+      "repo_label": "",
+      "github": {},
+      "thumbnail": "",
+      "visual_tone": 1,
       "citation_rank": 39,
       "selected": false,
       "selection_reasons": []
@@ -6245,7 +6433,7 @@
       "venue_display": "arXiv preprint arXiv:2505.14246, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 64,
+      "citations": 66,
       "metadata": [
         {
           "key": "publication_date",
@@ -6351,7 +6539,7 @@
       "venue_display": "ICCV, 2025",
       "venue_short": "ICCV",
       "year": 2025,
-      "citations": 60,
+      "citations": 64,
       "metadata": [
         {
           "key": "publication_date",
@@ -6381,7 +6569,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 5,
-      "citation_rank": 45,
+      "citation_rank": 43,
       "selected": false,
       "selection_reasons": []
     },
@@ -6781,7 +6969,7 @@
       "venue_display": "arXiv preprint arXiv:2508.21148, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 55,
+      "citations": 56,
       "metadata": [
         {
           "key": "publication_date",
@@ -6812,7 +7000,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
-      "citation_rank": 47,
+      "citation_rank": 46,
       "selected": false,
       "selection_reasons": []
     },
@@ -7003,7 +7191,7 @@
       "venue_display": "CVPR Spotlight, 2025",
       "venue_short": "CVPR",
       "year": 2025,
-      "citations": 41,
+      "citations": 42,
       "metadata": [
         {
           "key": "publication_date",
@@ -7114,7 +7302,7 @@
       "venue_display": "ACL Findings, 2025",
       "venue_short": "ACL",
       "year": 2025,
-      "citations": 37,
+      "citations": 40,
       "metadata": [
         {
           "key": "publication_date",
@@ -7462,7 +7650,7 @@
       "venue_display": "ACL, 2025",
       "venue_short": "ACL",
       "year": 2025,
-      "citations": 32,
+      "citations": 33,
       "metadata": [
         {
           "key": "publication_date",
@@ -7821,7 +8009,7 @@
       "venue_display": "ICCV, 2025, 447-456",
       "venue_short": "ICCV",
       "year": 2025,
-      "citations": 23,
+      "citations": 24,
       "metadata": [
         {
           "key": "publication_date",
@@ -8188,7 +8376,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
-      "citation_rank": 73,
+      "citation_rank": 74,
       "selected": false,
       "selection_reasons": []
     },
@@ -8299,7 +8487,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 74,
+      "citation_rank": 75,
       "selected": false,
       "selection_reasons": []
     },
@@ -8400,7 +8588,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 1,
-      "citation_rank": 81,
+      "citation_rank": 82,
       "selected": false,
       "selection_reasons": []
     },
@@ -8536,7 +8724,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 82,
+      "citation_rank": 83,
       "selected": false,
       "selection_reasons": []
     },
@@ -8772,7 +8960,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 86,
+      "citation_rank": 87,
       "selected": false,
       "selection_reasons": []
     },
@@ -8871,7 +9059,7 @@
       "venue_display": "European Conference on Computer Vision (ECCV), 2024",
       "venue_short": "ECCV",
       "year": 2024,
-      "citations": 3278,
+      "citations": 3341,
       "metadata": [
         {
           "key": "publication_date",
@@ -9006,7 +9194,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 1468,
+      "citations": 1527,
       "metadata": [
         {
           "key": "publication_date",
@@ -9470,7 +9658,7 @@
       "venue_display": "arXiv preprint arXiv:2403.17297, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 835,
+      "citations": 841,
       "metadata": [
         {
           "key": "publication_date",
@@ -9585,7 +9773,7 @@
       "venue_display": "ACM International Conference on Multimedia (MM), 2024",
       "venue_short": "ACM MM",
       "year": 2024,
-      "citations": 728,
+      "citations": 744,
       "metadata": [
         {
           "key": "publication_date",
@@ -9618,14 +9806,14 @@
         "full_name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
-        "stars": 4501,
-        "stars_display": "4,501",
+        "stars": 4509,
+        "stars_display": "4,509",
         "forks": 802,
         "forks_display": "802",
         "watchers": 14,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-22T01:56:46Z",
+        "updated_at": "2026-11-27T07:18:24Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/vlmevalkit.webp",
@@ -9740,7 +9928,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 573,
+      "citations": 577,
       "metadata": [
         {
           "key": "publication_date",
@@ -9928,7 +10116,7 @@
       "venue_display": "arXiv preprint arXiv:2401.16420, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 480,
+      "citations": 482,
       "metadata": [
         {
           "key": "publication_date",
@@ -10016,7 +10204,7 @@
       "venue_display": "Empirical Methods in Natural Language Processing (EMNLP), Findings, 2024",
       "venue_short": "EMNLP",
       "year": 2024,
-      "citations": 361,
+      "citations": 372,
       "metadata": [
         {
           "key": "publication_date",
@@ -10224,7 +10412,7 @@
       "venue_display": "arXiv preprint arXiv:2407.03320, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 338,
+      "citations": 342,
       "metadata": [
         {
           "key": "publication_date",
@@ -10320,7 +10508,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 260,
+      "citations": 264,
       "metadata": [
         {
           "key": "publication_date",
@@ -10354,19 +10542,19 @@
         "full_name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
-        "stars": 4501,
-        "stars_display": "4,501",
+        "stars": 4509,
+        "stars_display": "4,509",
         "forks": 802,
         "forks_display": "802",
         "watchers": 14,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-22T01:56:46Z",
+        "updated_at": "2026-11-27T07:18:24Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/mmbench-video.webp",
       "visual_tone": 2,
-      "citation_rank": 18,
+      "citation_rank": 19,
       "selected": true,
       "selection_reasons": [
         "lead_author_and_influential",
@@ -10514,7 +10702,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 246,
+      "citations": 247,
       "metadata": [
         {
           "key": "publication_date",
@@ -10674,7 +10862,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 188,
+      "citations": 196,
       "metadata": [
         {
           "key": "publication_date",
@@ -10781,7 +10969,7 @@
       "venue_display": "Annual Meeting of the Association for Computational Linguistics (ACL), Findings, 2024",
       "venue_short": "ACL",
       "year": 2024,
-      "citations": 174,
+      "citations": 179,
       "metadata": [
         {
           "key": "publication_date",
@@ -10898,7 +11086,7 @@
       "venue_display": "arXiv preprint arXiv:2411.15296, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 126,
+      "citations": 127,
       "metadata": [
         {
           "key": "publication_date",
@@ -10998,7 +11186,7 @@
       "venue_display": "Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), 2024",
       "venue_short": "ACL",
       "year": 2024,
-      "citations": 106,
+      "citations": 108,
       "metadata": [
         {
           "key": "publication_date",
@@ -11247,7 +11435,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 43,
+      "citation_rank": 44,
       "selected": false,
       "selection_reasons": []
     },
@@ -11333,7 +11521,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 46,
+      "citation_rank": 47,
       "selected": false,
       "selection_reasons": []
     },
@@ -11405,7 +11593,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 54,
+      "citations": 56,
       "metadata": [
         {
           "key": "publication_date",
@@ -11551,7 +11739,7 @@
       },
       "thumbnail": "/images/publications/ada-leval.webp",
       "visual_tone": 1,
-      "citation_rank": 50,
+      "citation_rank": 51,
       "selected": true,
       "selection_reasons": [
         "lead_author_and_influential"
@@ -11683,7 +11871,7 @@
       "venue_display": "arXiv preprint arXiv:2309.15112, 2023",
       "venue_short": "arXiv",
       "year": 2023,
-      "citations": 407,
+      "citations": 408,
       "metadata": [
         {
           "key": "publication_date",
@@ -11870,7 +12058,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2023",
       "venue_short": "NeurIPS",
       "year": 2023,
-      "citations": 268,
+      "citations": 269,
       "metadata": [
         {
           "key": "publication_date",
@@ -11916,7 +12104,7 @@
       },
       "thumbnail": "/images/publications/journeydb.webp",
       "visual_tone": 5,
-      "citation_rank": 17,
+      "citation_rank": 18,
       "selected": true,
       "selection_reasons": [
         "top_cited_compact_team"
@@ -11968,7 +12156,7 @@
       "venue_display": "AAAI Conference on Artificial Intelligence (AAAI), 2023",
       "venue_short": "AAAI",
       "year": 2023,
-      "citations": 95,
+      "citations": 96,
       "metadata": [
         {
           "key": "publication_date",
@@ -12000,7 +12188,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
-      "citation_rank": 33,
+      "citation_rank": 34,
       "selected": false,
       "selection_reasons": []
     },
@@ -12091,7 +12279,7 @@
       "github": {},
       "thumbnail": "/images/publications/skeletr.webp",
       "visual_tone": 2,
-      "citation_rank": 36,
+      "citation_rank": 38,
       "selected": true,
       "selection_reasons": [
         "lead_author_and_influential"
@@ -12143,7 +12331,7 @@
       "venue_display": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022",
       "venue_short": "CVPR",
       "year": 2022,
-      "citations": 1391,
+      "citations": 1399,
       "metadata": [
         {
           "key": "publication_date",
@@ -12184,7 +12372,7 @@
         "watchers": 13,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-20T21:26:30Z",
+        "updated_at": "2026-11-25T19:24:03Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/posec3d.webp",
@@ -12237,7 +12425,7 @@
       "venue_display": "ACM International Conference on Multimedia (MM), 2022",
       "venue_short": "ACM MM",
       "year": 2022,
-      "citations": 338,
+      "citations": 339,
       "metadata": [
         {
           "key": "publication_date",
@@ -12260,7 +12448,7 @@
       ],
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:ufrVoPGSRksC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11980149481795275896,12479142576484571021,10191852274428660131,10743979132252524227,4416286946337831150",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11980149481795275896,12479142576484571021,10743979132252524227,10191852274428660131,4416286946337831150",
         "paper": "https://arxiv.org/abs/2205.09443",
         "code": "https://github.com/kennymckormick/pyskl"
       },
@@ -12278,7 +12466,7 @@
         "watchers": 13,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-20T21:26:30Z",
+        "updated_at": "2026-11-25T19:24:03Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/pyskl.webp",
@@ -12331,7 +12519,7 @@
       "venue_display": "arXiv preprint arXiv:2210.05895, 2022",
       "venue_short": "arXiv",
       "year": 2022,
-      "citations": 140,
+      "citations": 141,
       "metadata": [
         {
           "key": "publication_date",
@@ -12372,7 +12560,7 @@
         "watchers": 13,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-20T21:26:30Z",
+        "updated_at": "2026-11-25T19:24:03Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/dg-stgcn.webp",
@@ -12429,7 +12617,7 @@
       "venue_display": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022",
       "venue_short": "CVPR",
       "year": 2022,
-      "citations": 43,
+      "citations": 44,
       "metadata": [
         {
           "key": "publication_date",
@@ -12550,7 +12738,7 @@
       },
       "thumbnail": "/images/publications/transrank.webp",
       "visual_tone": 1,
-      "citation_rank": 53,
+      "citation_rank": 55,
       "selected": true,
       "selection_reasons": [
         "lead_author_and_influential"
@@ -12633,7 +12821,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 68,
+      "citation_rank": 69,
       "selected": false,
       "selection_reasons": []
     },
@@ -12778,14 +12966,14 @@
         "full_name": "open-mmlab/mmaction2",
         "url": "https://github.com/open-mmlab/mmaction2",
         "description": "OpenMMLab's Next Generation Video Understanding Toolbox and Benchmark",
-        "stars": 5203,
-        "stars_display": "5,203",
-        "forks": 1355,
-        "forks_display": "1,355",
+        "stars": 5208,
+        "stars_display": "5,208",
+        "forks": 1354,
+        "forks_display": "1,354",
         "watchers": 43,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-11-21T10:38:41Z",
+        "updated_at": "2026-11-29T04:30:34Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/omnisource.webp",
@@ -12965,8 +13153,8 @@
       "full_name": "open-compass/VLMEvalKit",
       "url": "https://github.com/open-compass/VLMEvalKit",
       "description": "An all-in-one evaluation toolkit for large vision-language and multimodal models. It connects model inference, benchmark execution, scoring, and result comparison in one reproducible workflow used by both researchers and practitioners.",
-      "stars": 4501,
-      "stars_display": "4,501",
+      "stars": 4509,
+      "stars_display": "4,509",
       "forks": 802,
       "forks_display": "802",
       "watchers": 14,
@@ -12975,7 +13163,7 @@
         "Multimodal Evaluation",
         "Evaluation Infrastructure"
       ],
-      "updated_at": "2026-11-22T01:56:46Z",
+      "updated_at": "2026-11-27T07:18:24Z",
       "source": "github_api"
     },
     {
@@ -12983,17 +13171,17 @@
       "full_name": "open-compass/opencompass",
       "url": "https://github.com/open-compass/opencompass",
       "description": "A comprehensive platform for evaluating large language and multimodal models. Its modular configs, task scheduling, evaluators, and reporting tools make broad and reproducible model comparisons easier to run and extend.",
-      "stars": 7613,
-      "stars_display": "7,613",
-      "forks": 916,
-      "forks_display": "916",
+      "stars": 7653,
+      "stars_display": "7,653",
+      "forks": 927,
+      "forks_display": "927",
       "watchers": 30,
       "language": "Python",
       "topics": [
         "LLM Evaluation",
         "Benchmarking Platform"
       ],
-      "updated_at": "2026-11-22T12:28:44Z",
+      "updated_at": "2026-11-29T09:18:02Z",
       "source": "github_api"
     },
     {
@@ -13011,7 +13199,7 @@
         "Skeleton Action",
         "Video Recognition"
       ],
-      "updated_at": "2026-11-20T21:26:30Z",
+      "updated_at": "2026-11-25T19:24:03Z",
       "source": "github_api"
     },
     {
@@ -13019,17 +13207,17 @@
       "full_name": "open-mmlab/mmaction2",
       "url": "https://github.com/open-mmlab/mmaction2",
       "description": "OpenMMLab's modular video-understanding toolbox for action recognition, localization, skeleton-based recognition, and related tasks. It offers reusable components, extensive model coverage, and standardized training and inference pipelines.",
-      "stars": 5203,
-      "stars_display": "5,203",
-      "forks": 1355,
-      "forks_display": "1,355",
+      "stars": 5208,
+      "stars_display": "5,208",
+      "forks": 1354,
+      "forks_display": "1,354",
       "watchers": 43,
       "language": "Python",
       "topics": [
         "Video Understanding",
         "OpenMMLab"
       ],
-      "updated_at": "2026-11-21T10:38:41Z",
+      "updated_at": "2026-11-29T04:30:34Z",
       "source": "github_api"
     }
   ]

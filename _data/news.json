@@ -1,11 +1,27 @@
 [
   {
+    "date": "2026-11-25",
+    "label": "2026-11-25",
+    "year": 2026,
+    "category": "Publication",
+    "featured": true,
+    "content": "<a href=\"https://doi.org/10.1109/TPAMI.2026.3757374\"><strong>Visual-RFT++</strong></a> appears in <strong>IEEE TPAMI</strong>, extending visual reinforcement fine-tuning to multimodal tool use."
+  },
+  {
     "date": "2026-11-02",
     "label": "2026-11-02",
     "year": 2026,
     "category": "Preprint",
     "featured": true,
     "content": "<a href=\"https://arxiv.org/abs/2611.02540\"><strong>PixelBench</strong></a> is available as an arXiv preprint, evaluating pixel-by-pixel image generation and understanding by LLMs."
+  },
+  {
+    "date": "2026-10",
+    "label": "2026-10",
+    "year": 2026,
+    "category": "Publication",
+    "featured": false,
+    "content": "Two papers appear in the <strong>EMNLP 2026</strong> proceedings: <a href=\"https://aclanthology.org/2026.emnlp-main.1264/\">Can Retrieval Heads See Images?</a> and <a href=\"https://aclanthology.org/2026.emnlp-main.1587/\">Beyond the Current Observation</a>."
   },
   {
     "date": "2026-09-24",
@@ -24,12 +40,12 @@
     "content": "<a href=\"https://link.springer.com/chapter/10.1007/978-3-032-37553-7_1\"><strong>LEGO-Puzzles</strong></a> is published at <strong>ECCV 2026</strong>."
   },
   {
-    "date": "2026-08",
-    "label": "2026-08",
+    "date": "2026-07",
+    "label": "2026-07",
     "year": 2026,
     "category": "Publication",
     "featured": false,
-    "content": "Two papers are accepted by <strong>EMNLP 2026</strong>, studying multimodal retrieval heads and controllable non-Markov games."
+    "content": "Two papers appear in <strong>Findings of ACL 2026</strong>: <a href=\"https://aclanthology.org/2026.findings-acl.1417/\">OPT-BENCH</a> and <a href=\"https://aclanthology.org/2026.findings-acl.1413/\">Forge</a>."
   },
   {
     "date": "2026-06-23",
@@ -46,14 +62,6 @@
     "category": "Publication",
     "featured": true,
     "content": "Five papers are published at <strong>CVPR 2026</strong>, covering GUI-agent evaluation, spatial self-supervised RL, agentic reward modeling, visual reasoning, and poster intelligence."
-  },
-  {
-    "date": "2026-05",
-    "label": "2026-05",
-    "year": 2026,
-    "category": "Publication",
-    "featured": false,
-    "content": "Two papers are published at <strong>ACL 2026</strong>: <a href=\"https://arxiv.org/abs/2506.10764\">OPT-BENCH</a> and <a href=\"https://arxiv.org/abs/2510.16476\">NP-Engine</a>."
   },
   {
     "date": "2026-02-14",

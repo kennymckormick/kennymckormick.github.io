@@ -38,8 +38,21 @@
     }
   ],
   "publications": {
+    "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use": {
+      "short_title": "Visual-RFT++",
+      "authors": ["Ziyu Liu", "Zeyi Sun", "Xiaoyi Dong", "Yuhang Cao", "Haodong Duan", "Dahua Lin", "Jiaqi Wang", "Yuhang Zang"],
+      "author_roles": {"Yuhang Zang": ["corresponding"]},
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "venue_short": "IEEE TPAMI",
+      "year": 2026,
+      "topics": ["Reinforcement Learning", "Multimodal Agents", "Visual Reasoning"],
+      "repo": "Liuziyu77/Visual-RFT",
+      "links": {"paper": "https://doi.org/10.1109/TPAMI.2026.3757374"}
+    },
     "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?": {
       "authors": ["Haoquan Zhang", "Feiyang Liu", "Juanxi Tian", "Wanhua Li", "Haodong Duan", "Weiyang Liu"],
+      "author_roles": {"Haodong Duan": ["corresponding"]},
+      "repo": "HaoquanZhang/PixelBench",
       "links": {"paper": "https://arxiv.org/abs/2611.02540"}
     },
     "Affordance Benchmark for MLLMs": {
@@ -63,7 +76,20 @@
       "repo": "CUHK-ARISE/VisFactor",
       "links": {"paper": "https://arxiv.org/abs/2502.16435"}
     },
+    "Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models": {
+      "venue": "EMNLP",
+      "year": 2026,
+      "author_roles": {
+        "Aaron Branson Cigres Li": ["equal"],
+        "Zhaowei Wang": ["equal"]
+      },
+      "repo": "HKUST-KnowComp/MMRetHead",
+      "links": {"paper": "https://aclanthology.org/2026.emnlp-main.1264/"}
+    },
     "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games": {
+      "venue": "EMNLP",
+      "year": 2026,
+      "links": {"paper": "https://aclanthology.org/2026.emnlp-main.1587/"},
       "author_roles": {
         "Shengyuan Ding": ["equal"],
         "Xilin Wei": ["equal"],
@@ -73,12 +99,76 @@
         "Yuhang Zang": ["corresponding"]
       }
     },
+    "OPT-BENCH: Evaluating LLM Agent on Large-Scale Search Spaces Optimization Problems": {
+      "title": "OPT-BENCH: Evaluating the Iterative Self-Optimization of LLM Agents in Large-Scale Search Spaces",
+      "venue": "ACL Findings",
+      "year": 2026,
+      "author_roles": {"Qingwen Liu": ["corresponding"]},
+      "links": {"paper": "https://aclanthology.org/2026.findings-acl.1417/"}
+    },
+    "Np-engine: Empowering optimization reasoning in large language models with verifiable synthetic np problems": {
+      "title": "Forge: Quality-Aware Reinforcement Learning for NP-Hard Optimization in LLMs",
+      "authors": ["Xiaozhe Li", "Xinyu Fang", "Shengyuan Ding", "Yang Li", "Linyang Li", "Haodong Duan", "Qingwen Liu", "Kai Chen"],
+      "author_roles": {"Qingwen Liu": ["corresponding"]},
+      "venue": "ACL Findings",
+      "year": 2026,
+      "repo": "OliverLeeXZ/NP-Engine",
+      "links": {"paper": "https://aclanthology.org/2026.findings-acl.1413/"}
+    },
     "Seed2.1 model card: Agentic intelligence for productivity": {
       "title": "Seed2.1 Model Card: Agentic Intelligence for Productivity",
       "venue": "Technical Report",
       "venue_display": "ByteDance Seed Technical Report, 2026",
       "year": 2026,
       "links": {"paper": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf"}
+    },
+    "Project Imaging-X: A Survey of 1000+ Open-Access Medical Imaging Datasets for Foundation Model Development": {
+      "title": "Project Imaging-X: A Survey of 1000+ Open-Access Medical Imaging Datasets for Foundation Model Development",
+      "authors": [
+        "Zhongying Deng", "Cheng Tang", "Ziyan Huang", "Jiashi Lin", "Ying Chen",
+        "Junzhi Ning", "Chenglong Ma", "Jiyao Liu", "Wei Li", "Yinghao Zhu",
+        "Shujian Gao", "Yanyan Huang", "Sibo Ju", "Yanzhou Su", "Pengcheng Chen",
+        "Wenhao Tang", "Tianbin Li", "Haoyu Wang", "Yuanfeng Ji", "Hui Sun",
+        "Shaobo Min", "Liang Peng", "Feilong Tang", "Haochen Xue", "Rulin Zhou",
+        "Chaoyang Zhang", "Wenjie Li", "Shaohao Rui", "Weijie Ma", "Xingyue Zhao",
+        "Yibin Wang", "Kun Yuan", "Zhaohui Lu", "Shujun Wang", "Jinjie Wei",
+        "Lihao Liu", "Dingkang Yang", "Lin Wang", "Yulong Li", "Haolin Yang",
+        "Yiqing Shen", "Lequan Yu", "Xiaowei Hu", "Yun Gu", "Yicheng Wu",
+        "Benyou Wang", "Minghui Zhang", "Angelica I. Aviles-Rivero", "Qi Gao", "Hongming Shan",
+        "Xiaoyu Ren", "Fang Yan", "Hongyu Zhou", "Haodong Duan", "Maosong Cao",
+        "Shanshan Wang", "Bin Fu", "Xiaomeng Li", "Zhi Hou", "Chunfeng Song",
+        "Lei Bai", "Yuan Cheng", "Yuandong Pu", "Xiang Li", "Wenhai Wang",
+        "Hao Chen", "Jiaxin Zhuang", "Songyang Zhang", "Huiguang He", "Mengzhang Li",
+        "Bohan Zhuang", "Zhian Bai", "Rongshan Yu", "Liansheng Wang", "Yukun Zhou",
+        "Xiaosong Wang", "Xin Guo", "Guanbin Li", "Xiangru Lin", "Dakai Jin",
+        "Mianxin Liu", "Wenlong Zhang", "Qi Qin", "Conghui He", "Yuqiang Li",
+        "Ye Luo", "Nanqing Dong", "Jie Xu", "Wenqi Shao", "Bo Zhang",
+        "Qiujuan Yan", "Yihao Liu", "Zhi Lu", "Yuewen Cao", "Zongwei Zhou",
+        "Jianming Liang", "Shixiang Tang", "Qi Duan", "Dongzhan Zhou", "Chen Jiang",
+        "Yuyin Zhou", "Yanwu Xu", "Jiancheng Yang", "Shaoting Zhang", "Xiaohong Liu",
+        "Siqi Luo", "Yi Xin", "Chaoyu Liu", "Haochen Wen", "Xin Chen",
+        "Alejandro Lozano", "Min Woo Sun", "Yuhui Zhang", "Yue Yao", "Xiaoxiao Sun",
+        "Serena Yeung-Levy", "Xia Li", "Jing Ke", "Chunhui Zhang", "Zongyuan Ge",
+        "Ming Hu", "Jin Ye", "Zhifeng Li", "Yirong Chen", "Yu Qiao",
+        "Junjun He"
+      ],
+      "author_roles": {
+        "Zhongying Deng": ["equal"],
+        "Cheng Tang": ["equal"],
+        "Ziyan Huang": ["equal"],
+        "Jiashi Lin": ["equal"],
+        "Ying Chen": ["equal"],
+        "Junzhi Ning": ["equal"],
+        "Chenglong Ma": ["equal"],
+        "Ming Hu": ["corresponding"],
+        "Jin Ye": ["corresponding"],
+        "Zhifeng Li": ["corresponding"],
+        "Yirong Chen": ["corresponding"],
+        "Yu Qiao": ["corresponding"],
+        "Junjun He": ["corresponding"]
+      },
+      "repo": "uni-medical/Project-Imaging-X",
+      "links": {"paper": "https://arxiv.org/abs/2603.27460"}
     },
     "OpenCompass: A Universal Evaluation Platform for Large Language Models": {
       "author_order": "alphabetical"
