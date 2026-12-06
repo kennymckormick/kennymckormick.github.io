@@ -1,6 +1,6 @@
 {
   "scholar_id": "vi3W-m8AAAAJ",
-  "self_names": ["Haodong Duan", "H Duan"],
+  "self_names": ["Haodong Duan", "H Duan", "Kenny Duan"],
   "scholar_duplicates": {
     "vi3W-m8AAAAJ:0CzhzZyukY4C": "vi3W-m8AAAAJ:XiSMed-E-HIC"
   },
@@ -38,6 +38,30 @@
     }
   ],
   "publications": {
+    "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation": {
+      "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "authors": [
+        "Shuangrui Ding", "Xuanlang Dai", "Long Xing", "Shengyuan Ding", "Ziyu Liu", "Jingyi Yang",
+        "Penghui Yang", "Zhixiong Zhang", "Xilin Wei", "Xinyu Fang", "Yubo Ma", "Haodong Duan",
+        "Jing Shao", "Jiaqi Wang", "Dahua Lin", "Kai Chen", "Yuhang Zang"
+      ],
+      "author_roles": {
+        "Shuangrui Ding": ["first", "equal", "project_lead"],
+        "Xuanlang Dai": ["equal"],
+        "Long Xing": ["equal"],
+        "Yuhang Zang": ["corresponding"]
+      },
+      "repo": "InternLM/WildClawBench"
+    },
+    "VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification": {
+      "title": "VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification",
+      "authors": [
+        "Jiahao Meng", "Yue Tan", "Qi Xu", "Haochen Wang", "Zhongwei Ren", "Weisong Liu",
+        "Yuhao Wang", "Ray Zhang", "Jason Li", "Kenny Duan", "Yunhai Tong", "Ming-Hsuan Yang"
+      ],
+      "author_roles": {"Yunhai Tong": ["corresponding"]},
+      "repo": "marinero4972/VideoZeroBench"
+    },
     "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use": {
       "short_title": "Visual-RFT++",
       "authors": ["Ziyu Liu", "Zeyi Sun", "Xiaoyi Dong", "Yuhang Cao", "Haodong Duan", "Dahua Lin", "Jiaqi Wang", "Yuhang Zang"],
