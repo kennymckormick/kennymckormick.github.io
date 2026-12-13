@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "label": "2026-12-09",
+    "year": 2026,
+    "category": "Preprint",
+    "featured": true,
+    "content": "<a href=\"https://arxiv.org/abs/2612.14240\"><strong>SAMTok-v2</strong></a> is available as an arXiv preprint. It introduces an object tokenizer that accepts point, box, and mask prompts for region understanding and mask generation."
+  },
+  {
     "date": "2026-11-25",
     "label": "2026-11-25",
     "year": 2026,
@@ -29,7 +37,7 @@
     "year": 2026,
     "category": "Publication",
     "featured": true,
-    "content": "Three papers are scheduled for poster sessions at <strong>NeurIPS 2026</strong> in Sydney: <a href=\"https://neurips.cc/virtual/2026/poster/139489\">Castle-in-the-Air</a> on December 8, and <a href=\"https://neurips.cc/virtual/2026/poster/139505\">RISE-Video</a> and <a href=\"https://neurips.cc/virtual/2026/poster/148393\">Training Long-Context Vision-Language Models Effectively</a> on December 9."
+    "content": "The <strong>NeurIPS 2026</strong> program in Sydney listed three posters: <a href=\"https://neurips.cc/virtual/2026/poster/139489\">Castle-in-the-Air</a> on December 8, and <a href=\"https://neurips.cc/virtual/2026/poster/139505\">RISE-Video</a> and <a href=\"https://neurips.cc/virtual/2026/poster/148393\">Training Long-Context Vision-Language Models Effectively</a> on December 9."
   },
   {
     "date": "2026-09",

@@ -38,6 +38,22 @@
     }
   ],
   "publications": {
+    "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale": {
+      "authors": [
+        "Haobo Yuan", "Yueyi Sun", "Yujing Wang", "Ceyuan Yang", "Haodong Duan", "Xin Zhang",
+        "Ming Zeng", "Cheng Chen", "Guangcan Mai", "Lu Qi", "Yunhai Tong", "Tao Zhang",
+        "Yikang Zhou", "Yuhao Wang", "Haochen Wang", "Jiacong Wang", "Qingyu Shi", "Dengxian Gong",
+        "Zhengdong Hu", "Yuanzheng Wu", "Zhuochen Wang", "Bingyue Peng", "Ming-Hsuan Yang", "Xiangtai Li"
+      ],
+      "suppress_author_roles": true,
+      "venue": "arXiv preprint arXiv:2612.14240",
+      "venue_short": "arXiv",
+      "year": 2026,
+      "summary": "SAMTok-v2 encodes image regions from point, box, or mask prompts into two tokens for region understanding and mask generation.",
+      "topics": ["Image Understanding", "Data-Centric Learning", "Multimodal Generation"],
+      "repo": "Multimedia-Semantic-Analytics-Lab/SAMTok-v2",
+      "links": {"paper": "https://arxiv.org/abs/2612.14240"}
+    },
     "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation": {
       "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
       "authors": [
@@ -93,12 +109,30 @@
       ],
       "author_roles": {
         "Jen-Tse Huang": ["first"],
+        "Wenxuan Wang": ["corresponding"],
         "Haodong Duan": ["corresponding"]
       },
       "venue": "NeurIPS",
       "year": 2026,
       "repo": "CUHK-ARISE/VisFactor",
       "links": {"paper": "https://arxiv.org/abs/2502.16435"}
+    },
+    "RISE-Video: Can Video Generators Decode Implicit World Rules?": {
+      "author_roles": {
+        "Mingxin Liu": ["first", "equal"],
+        "Shuran Ma": ["equal"],
+        "Shibei Meng": ["equal"],
+        "Xiangyu Zhao": ["equal", "project_lead"],
+        "Xue Yang": ["corresponding"]
+      },
+      "repo": "VisionXLab/Rise-Video"
+    },
+    "Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context": {
+      "author_roles": {
+        "Yi Lin": ["corresponding"],
+        "Yangqiu Song": ["corresponding"]
+      },
+      "repo": "zhaowei-wang-nlp/MMProLong"
     },
     "Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models": {
       "venue": "EMNLP",
