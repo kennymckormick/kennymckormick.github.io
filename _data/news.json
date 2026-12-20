@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-17",
+    "label": "2026-12-17",
+    "year": 2026,
+    "category": "Publication",
+    "featured": true,
+    "content": "<a href=\"https://haoquanzhang.github.io/#news\"><strong>PixelBench</strong></a>, <a href=\"https://github.com/marinero4972/VideoZeroBench\">VideoZeroBench</a>, and <a href=\"https://github.com/VisionXLab/V-ICAL\">V-ICAL Bench</a> were accepted to <strong>ICLR 2027</strong>."
+  },
+  {
     "date": "2026-12-09",
     "label": "2026-12-09",
     "year": 2026,

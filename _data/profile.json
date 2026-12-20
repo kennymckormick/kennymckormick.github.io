@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:05:00+00:00",
+  "generated_at": "2026-12-20T13:06:33+00:00",
   "sources": {
     "scholar": "https://scholar.google.com/citations?user=vi3W-m8AAAAJ&hl=en&pagesize=100",
     "github": "https://github.com/kennymckormick"
@@ -20,22 +20,22 @@
       "ByteDance SEED"
     ],
     "scholar_interests": [
-      "Computer Vision",
-      "Video Understanding",
       "Multimodal Learning",
-      "Generative AI"
+      "Generative AI",
+      "LLM Evaluation",
+      "Large Language Model"
     ],
     "metrics": {
-      "citations": 20130,
-      "citations_recent": 20034,
+      "citations": 20380,
+      "citations_recent": 20279,
       "h_index": 50,
       "h_index_recent": 49,
       "i10_index": 76,
       "i10_index_recent": 76
     },
     "metrics_display": {
-      "citations": "20,130",
-      "citations_recent": "20,034",
+      "citations": "20,380",
+      "citations_recent": "20,279",
       "h_index": "50",
       "h_index_recent": "49",
       "i10_index": "76",
@@ -52,9 +52,11 @@
     "duplicate_entries": [],
     "detail_pages_fetched": 0,
     "detail_fetch_failures": [
+      "vi3W-m8AAAAJ:sNmaIFBj_lkC",
+      "vi3W-m8AAAAJ:lvd772isFD0C",
       "vi3W-m8AAAAJ:6yz0xqPARnAC",
-      "vi3W-m8AAAAJ:NyGDZy8z5eUC",
-      "vi3W-m8AAAAJ:otzGkya1bYkC"
+      "vi3W-m8AAAAJ:otzGkya1bYkC",
+      "vi3W-m8AAAAJ:NyGDZy8z5eUC"
     ],
     "full_author_count": 91,
     "metadata_count": 88
@@ -65,6 +67,355 @@
     "top_cited_max_authors": 15
   },
   "publications": [
+    {
+      "scholar_id": "vi3W-m8AAAAJ:sNmaIFBj_lkC",
+      "title": "VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification",
+      "short_title": "VideoZeroBench",
+      "authors": [
+        {
+          "name": "Jiahao Meng",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Yue Tan",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Qi Xu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haochen Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhongwei Ren",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Weisong Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhao Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Ray Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jason Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Kenny Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Yunhai Tong",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Ming-Hsuan Yang",
+          "is_self": false,
+          "roles": []
+        }
+      ],
+      "author_count": 12,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "ICLR",
+      "venue_display": "ICLR, 2027",
+      "venue_short": "ICLR",
+      "year": 2027,
+      "citations": 14,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2026/4/2"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "arXiv preprint arXiv:2604.01569"
+        }
+      ],
+      "description": "Recent video multimodal large language models achieve impressive results across various benchmarks. However, current evaluations suffer from two critical limitations: (1) inflated scores can mask deficiencies in fine-grained visual understanding and reasoning, and (2) answer correctness is often measured without verifying whether models identify the precise spatio-temporal evidence supporting their predictions. To address this, we present VideoZeroBench, a hierarchical benchmark designed for challenging long-video question answering that rigorously verifies spatio-temporal evidence. It comprises 500 manually annotated questions across 13 domains, paired with temporal intervals and spatial bounding boxes as evidence. To disentangle answering generation, temporal grounding, and spatial grounding, we introduce a five-level evaluation protocol that progressively tightens evidence requirements. Experiments show that even Gemini-3-Pro correctly answers fewer than 17% of questions under the standard end-to-end QA setting (Level-3). When grounding constraints are imposed, performance drops sharply: No model exceeds 1% accuracy when both correct answering and accurate spatio-temporal localization are required (Level-5), with most failing to achieve any correct grounded predictions. These results expose a significant gap between surface-level answer correctness and genuine evidence-based reasoning, revealing that grounded video understanding remains a bottleneck for long-video QA. We further analyze performance across minimal evidence spans, atomic abilities, and inference paradigms, providing insights for future …",
+      "summary": "Recent video multimodal large language models achieve impressive results across various benchmarks.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Video Understanding",
+        "Multimodal Evaluation",
+        "Benchmark Design"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:sNmaIFBj_lkC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6030082362429196172",
+        "paper": "https://arxiv.org/abs/2604.01569",
+        "code": "https://github.com/marinero4972/VideoZeroBench"
+      },
+      "repo": "marinero4972/VideoZeroBench",
+      "repo_label": "",
+      "github": {
+        "name": "VideoZeroBench",
+        "full_name": "marinero4972/VideoZeroBench",
+        "url": "https://github.com/marinero4972/VideoZeroBench",
+        "description": "[ICLR2027] Official implementation of \"VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification\"",
+        "stars": 28,
+        "stars_display": "28",
+        "forks": 0,
+        "forks_display": "0",
+        "watchers": 1,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-12-18T09:40:28Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 1,
+      "citation_rank": 68,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:lvd772isFD0C",
+      "title": "V-ICAL Bench: Evaluating Video In-Context Learning for Multimodal Agents in Interactive Environments",
+      "short_title": "V-ICAL Bench",
+      "authors": [
+        {
+          "name": "Ziqian Fan",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Shibo Xu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Junjie Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiangyu Zhao",
+          "is_self": false,
+          "roles": [
+            "project_lead"
+          ]
+        },
+        {
+          "name": "Shengyuan Ding",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yifan Yang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhenjie Yang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Yue Zhou",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Zhihang Zhong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xue Yang",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 11,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "ICLR",
+      "venue_display": "ICLR, 2027",
+      "venue_short": "ICLR",
+      "year": 2027,
+      "citations": 2,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2026/9/14"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "arXiv preprint arXiv:2609.15683"
+        }
+      ],
+      "description": "While In-Context Learning (ICL) enables models to adapt from exemplars without parameter updates, multimodal ICL remains largely underexplored, particularly regarding video demonstrations in interactive environments. For multimodal agents, learning from videos presents unique challenges: they must translate in-context demonstrations into executable policies, ground these policies in novel visual states, and iteratively refine actions based on environmental feedback. We introduce V-ICAL, a novel benchmark designed to evaluate video-based ICL for multimodal agents. Comprising 342 interactive tasks across 37 environments, V-ICAL utilizes human-curated demonstration videos as task-specific behavioral exemplars, evaluating agents through sustained interaction from a target initialization. The benchmark seamlessly connects in-context knowledge induction with core agentic capabilities, including state grounding, temporal memory, planning, and adaptation in dynamic environments. Extensive evaluations across 19 state-of-the-art multimodal agents reveal significant limitations: the best-performing model, Seed-2.1-Pro, achieves a score of only 54.4/100, while other leading models (e.g., Gemini-3.1-Pro, GPT-5.6) fail to surpass 50, far below the human baseline of 83.6. Controlled comparisons further demonstrate that current agents struggle to reliably translate video exemplars into effective policies, failing to yield consistent performance gains. Ultimately, V-ICAL exposes a critical gap in the ICL capabilities of multimodal agents, underscoring an urgent need for future research.",
+      "summary": "While In-Context Learning (ICL) enables models to adapt from exemplars without parameter updates, multimodal ICL remains largely underexplored, particularly regarding video demonstrations in interactive environments.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Agentic Systems",
+        "Video Understanding",
+        "Multimodal Evaluation"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:lvd772isFD0C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14873543367261059729",
+        "paper": "https://arxiv.org/abs/2609.15683",
+        "code": "https://github.com/VisionXLab/V-ICAL"
+      },
+      "repo": "VisionXLab/V-ICAL",
+      "repo_label": "",
+      "github": {
+        "name": "V-ICAL",
+        "full_name": "VisionXLab/V-ICAL",
+        "url": "https://github.com/VisionXLab/V-ICAL",
+        "description": "(ICLR 2027) Vision-based game playing and cross-evaluation platform",
+        "stars": 8,
+        "stars_display": "8",
+        "forks": 0,
+        "forks_display": "0",
+        "watchers": 0,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-12-18T03:41:37Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 4,
+      "citation_rank": 85,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:6yz0xqPARnAC",
+      "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
+      "short_title": "PixelBench",
+      "authors": [
+        {
+          "name": "Haoquan Zhang",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Feiyang Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Juanxi Tian",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Wanhua Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Weiyang Liu",
+          "is_self": false,
+          "roles": []
+        }
+      ],
+      "author_count": 6,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "ICLR",
+      "venue_display": "ICLR, 2027",
+      "venue_short": "ICLR",
+      "year": 2027,
+      "citations": 1,
+      "metadata": [],
+      "description": "",
+      "summary": "",
+      "detail_metadata_available": false,
+      "topics": [
+        "Multimodal Evaluation",
+        "LLM Evaluation",
+        "Benchmark Design"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:6yz0xqPARnAC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2253325216612084007",
+        "paper": "https://arxiv.org/abs/2611.02540",
+        "code": "https://github.com/HaoquanZhang/PixelBench"
+      },
+      "repo": "HaoquanZhang/PixelBench",
+      "repo_label": "",
+      "github": {
+        "name": "PixelBench",
+        "full_name": "HaoquanZhang/PixelBench",
+        "url": "https://github.com/HaoquanZhang/PixelBench",
+        "description": "",
+        "stars": 25,
+        "stars_display": "25",
+        "forks": 2,
+        "forks_display": "2",
+        "watchers": 0,
+        "language": null,
+        "topics": [],
+        "updated_at": null,
+        "source": "github_html"
+      },
+      "thumbnail": "",
+      "visual_tone": 3,
+      "citation_rank": 89,
+      "selected": false,
+      "selection_reasons": []
+    },
     {
       "scholar_id": "vi3W-m8AAAAJ:HIFyuExEbWQC",
       "title": "OpenCompass: A Universal Evaluation Platform for Large Language Models",
@@ -349,7 +700,7 @@
       "venue_display": "ICLR, 2026",
       "venue_short": "ICLR",
       "year": 2026,
-      "citations": 299,
+      "citations": 310,
       "metadata": [
         {
           "key": "publication_date",
@@ -385,8 +736,8 @@
         "description": "[ICLR 2026] MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence",
         "stars": 117,
         "stars_display": "117",
-        "forks": 2,
-        "forks_display": "2",
+        "forks": 3,
+        "forks_display": "3",
         "watchers": 2,
         "language": "Python",
         "topics": [],
@@ -497,7 +848,7 @@
       "venue_display": "ICLR, 2026",
       "venue_short": "ICLR",
       "year": 2026,
-      "citations": 196,
+      "citations": 197,
       "metadata": [
         {
           "key": "publication_date",
@@ -553,7 +904,7 @@
       "venue_display": "Seed Technical Reports, 2026",
       "venue_short": "Seed Technical Rep",
       "year": 2026,
-      "citations": 101,
+      "citations": 102,
       "metadata": [
         {
           "key": "publication_date",
@@ -662,7 +1013,7 @@
       "venue_display": "ECCV, 2026",
       "venue_short": "ECCV",
       "year": 2026,
-      "citations": 74,
+      "citations": 77,
       "metadata": [
         {
           "key": "publication_date",
@@ -826,7 +1177,7 @@
       "venue_display": "arXiv preprint arXiv:2605.10912, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 74,
+      "citations": 77,
       "metadata": [
         {
           "key": "publication_date",
@@ -859,14 +1210,14 @@
         "full_name": "InternLM/WildClawBench",
         "url": "https://github.com/InternLM/WildClawBench",
         "description": "An in-the-wild benchmark for AI agents in the production harness.",
-        "stars": 538,
-        "stars_display": "538",
-        "forks": 68,
-        "forks_display": "68",
+        "stars": 540,
+        "stars_display": "540",
+        "forks": 69,
+        "forks_display": "69",
         "watchers": 4,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-12-04T09:48:31Z",
+        "updated_at": "2026-12-19T03:14:17Z",
         "source": "github_api"
       },
       "thumbnail": "",
@@ -1067,7 +1418,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 44,
+      "citation_rank": 45,
       "selected": false,
       "selection_reasons": []
     },
@@ -1137,7 +1488,7 @@
       "venue_display": "CVPR, 2026",
       "venue_short": "CVPR",
       "year": 2026,
-      "citations": 53,
+      "citations": 55,
       "metadata": [
         {
           "key": "publication_date",
@@ -1194,7 +1545,7 @@
       "venue_display": "ByteDance Seed Technical Report, 2026",
       "venue_short": "Technical Report",
       "year": 2026,
-      "citations": 44,
+      "citations": 43,
       "metadata": [
         {
           "key": "publication_date",
@@ -1229,7 +1580,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 53,
+      "citation_rank": 54,
       "selected": false,
       "selection_reasons": []
     },
@@ -1400,7 +1751,7 @@
       "venue_display": "ACL Findings, 2026",
       "venue_short": "ACL",
       "year": 2026,
-      "citations": 19,
+      "citations": 20,
       "metadata": [
         {
           "key": "publication_date",
@@ -1504,8 +1855,8 @@
       "author_annotations_suppressed": false,
       "corresponding_fallback": false,
       "corresponding_fallback_author": "",
-      "venue": "NeurIPS",
-      "venue_display": "NeurIPS, 2026",
+      "venue": "NeurIPS E&D",
+      "venue_display": "NeurIPS E&D, 2026",
       "venue_short": "NeurIPS",
       "year": 2026,
       "citations": 17,
@@ -1535,7 +1886,7 @@
       ],
       "links": {
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:anf4URPfarAC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8529137492236512432,7999749026228437471,16518829331134387001",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8529137492236512432,7999749026228437471,7715514452190530754,16518829331134387001",
         "paper": "https://arxiv.org/abs/2502.16435",
         "code": "https://github.com/CUHK-ARISE/VisFactor"
       },
@@ -1680,6 +2031,140 @@
       "thumbnail": "",
       "visual_tone": 3,
       "citation_rank": 67,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:cWzG1nlazyYC",
+      "title": "Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models",
+      "short_title": "Can Retrieval Heads See Ima…",
+      "authors": [
+        {
+          "name": "Aaron Branson Cigres Li",
+          "is_self": false,
+          "roles": [
+            "first",
+            "equal"
+          ]
+        },
+        {
+          "name": "Zhaowei Wang",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Yu Zhao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yiming Du",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haobo Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiyu Ren",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Ginny Wong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Simon See",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Lishu Luo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Pasquale Minervini",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yangqiu Song",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 12,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": true,
+      "corresponding_fallback_author": "Yangqiu Song",
+      "venue": "EMNLP",
+      "venue_display": "EMNLP, 2026",
+      "venue_short": "EMNLP",
+      "year": 2026,
+      "citations": 14,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2026/5/26"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "EMNLP, 2026"
+        }
+      ],
+      "description": "Large vision-language models increasingly rely on long-context modeling to reason over documents, hour-level videos, and long-horizon agent trajectories, requiring them to locate relevant evidence across interleaved text and images. Prior work has studied this behavior using retrieval heads in large language models, but its copy-based criterion does not directly apply when evidence appears in images. We introduce a multimodal retrieval head detection method that scores attention from question tokens to textual or visual evidence. With this method, we show that multimodal retrieval heads are sparse, intrinsic, and causally important: only 4.4-10.2% of attention heads account for 50% of the positive retrieval-score mass, and masking the top-5% selected heads drops MMLongBench-Doc from 48.2% to 5.7% and SlideVQA from 71.2% to 8.9%, while random-head masking is far less damaging. Further analysis shows that these heads are partly shared across modalities yet remain dynamic within each modality, with image retrieval heads changing more than text retrieval heads as context length and haystack modality change. Without further training, we find that these heads can also be used directly to rank visually rich documents: on MMDocIR, Qwen3-VL-8B selected-head scoring improves Recall@1 by 7.7/7.4 macro/micro points for page retrieval and 6.3/6.8 points for layout retrieval over the strongest reported baseline.",
+      "summary": "Large vision-language models increasingly rely on long-context modeling to reason over documents, hour-level videos, and long-horizon agent trajectories, requiring them to locate relevant evidence across interleaved text and images.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Long-Context Modeling",
+        "LLM Evaluation",
+        "Foundation Models"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:cWzG1nlazyYC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13954369611626287509,9131406200074637213",
+        "paper": "https://aclanthology.org/2026.emnlp-main.1264/",
+        "code": "https://github.com/HKUST-KnowComp/MMRetHead"
+      },
+      "repo": "HKUST-KnowComp/MMRetHead",
+      "repo_label": "",
+      "github": {
+        "name": "MMRetHead",
+        "full_name": "HKUST-KnowComp/MMRetHead",
+        "url": "https://github.com/HKUST-KnowComp/MMRetHead",
+        "description": "Official code release for the paper: Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models",
+        "stars": 6,
+        "stars_display": "6",
+        "forks": 0,
+        "forks_display": "0",
+        "watchers": 0,
+        "language": "Python",
+        "topics": [],
+        "updated_at": "2026-12-04T18:24:10Z",
+        "source": "github_api"
+      },
+      "thumbnail": "",
+      "visual_tone": 4,
+      "citation_rank": 69,
       "selected": false,
       "selection_reasons": []
     },
@@ -2019,7 +2504,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 68,
+      "citation_rank": 70,
       "selected": false,
       "selection_reasons": []
     },
@@ -2120,271 +2605,6 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 70,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:cWzG1nlazyYC",
-      "title": "Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models",
-      "short_title": "Can Retrieval Heads See Ima…",
-      "authors": [
-        {
-          "name": "Aaron Branson Cigres Li",
-          "is_self": false,
-          "roles": [
-            "first",
-            "equal"
-          ]
-        },
-        {
-          "name": "Zhaowei Wang",
-          "is_self": false,
-          "roles": [
-            "equal"
-          ]
-        },
-        {
-          "name": "Yu Zhao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yiming Du",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haobo Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiyu Ren",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ginny Wong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Simon See",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Lishu Luo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Pasquale Minervini",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yangqiu Song",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 12,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Yangqiu Song",
-      "venue": "EMNLP",
-      "venue_display": "EMNLP, 2026",
-      "venue_short": "EMNLP",
-      "year": 2026,
-      "citations": 13,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2026/5/26"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "EMNLP, 2026"
-        }
-      ],
-      "description": "Large vision-language models increasingly rely on long-context modeling to reason over documents, hour-level videos, and long-horizon agent trajectories, requiring them to locate relevant evidence across interleaved text and images. Prior work has studied this behavior using retrieval heads in large language models, but its copy-based criterion does not directly apply when evidence appears in images. We introduce a multimodal retrieval head detection method that scores attention from question tokens to textual or visual evidence. With this method, we show that multimodal retrieval heads are sparse, intrinsic, and causally important: only 4.4-10.2% of attention heads account for 50% of the positive retrieval-score mass, and masking the top-5% selected heads drops MMLongBench-Doc from 48.2% to 5.7% and SlideVQA from 71.2% to 8.9%, while random-head masking is far less damaging. Further analysis shows that these heads are partly shared across modalities yet remain dynamic within each modality, with image retrieval heads changing more than text retrieval heads as context length and haystack modality change. Without further training, we find that these heads can also be used directly to rank visually rich documents: on MMDocIR, Qwen3-VL-8B selected-head scoring improves Recall@1 by 7.7/7.4 macro/micro points for page retrieval and 6.3/6.8 points for layout retrieval over the strongest reported baseline.",
-      "summary": "Large vision-language models increasingly rely on long-context modeling to reason over documents, hour-level videos, and long-horizon agent trajectories, requiring them to locate relevant evidence across interleaved text and images.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Long-Context Modeling",
-        "LLM Evaluation",
-        "Foundation Models"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:cWzG1nlazyYC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13954369611626287509,9131406200074637213",
-        "paper": "https://aclanthology.org/2026.emnlp-main.1264/",
-        "code": "https://github.com/HKUST-KnowComp/MMRetHead"
-      },
-      "repo": "HKUST-KnowComp/MMRetHead",
-      "repo_label": "",
-      "github": {
-        "name": "MMRetHead",
-        "full_name": "HKUST-KnowComp/MMRetHead",
-        "url": "https://github.com/HKUST-KnowComp/MMRetHead",
-        "description": "Official code release for the paper: Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models",
-        "stars": 6,
-        "stars_display": "6",
-        "forks": 0,
-        "forks_display": "0",
-        "watchers": 0,
-        "language": "Python",
-        "topics": [],
-        "updated_at": "2026-12-04T18:24:10Z",
-        "source": "github_api"
-      },
-      "thumbnail": "",
-      "visual_tone": 4,
-      "citation_rank": 71,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:sNmaIFBj_lkC",
-      "title": "VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification",
-      "short_title": "VideoZeroBench",
-      "authors": [
-        {
-          "name": "Jiahao Meng",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Yue Tan",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Qi Xu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haochen Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhongwei Ren",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Weisong Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhao Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Ray Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jason Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Kenny Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Yunhai Tong",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Ming-Hsuan Yang",
-          "is_self": false,
-          "roles": []
-        }
-      ],
-      "author_count": 12,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": false,
-      "corresponding_fallback_author": "",
-      "venue": "arXiv preprint arXiv:2604.01569",
-      "venue_display": "arXiv preprint arXiv:2604.01569, 2026",
-      "venue_short": "arXiv",
-      "year": 2026,
-      "citations": 13,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2026/4/2"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "arXiv preprint arXiv:2604.01569"
-        }
-      ],
-      "description": "Recent video multimodal large language models achieve impressive results across various benchmarks. However, current evaluations suffer from two critical limitations: (1) inflated scores can mask deficiencies in fine-grained visual understanding and reasoning, and (2) answer correctness is often measured without verifying whether models identify the precise spatio-temporal evidence supporting their predictions. To address this, we present VideoZeroBench, a hierarchical benchmark designed for challenging long-video question answering that rigorously verifies spatio-temporal evidence. It comprises 500 manually annotated questions across 13 domains, paired with temporal intervals and spatial bounding boxes as evidence. To disentangle answering generation, temporal grounding, and spatial grounding, we introduce a five-level evaluation protocol that progressively tightens evidence requirements. Experiments show that even Gemini-3-Pro correctly answers fewer than 17% of questions under the standard end-to-end QA setting (Level-3). When grounding constraints are imposed, performance drops sharply: No model exceeds 1% accuracy when both correct answering and accurate spatio-temporal localization are required (Level-5), with most failing to achieve any correct grounded predictions. These results expose a significant gap between surface-level answer correctness and genuine evidence-based reasoning, revealing that grounded video understanding remains a bottleneck for long-video QA. We further analyze performance across minimal evidence spans, atomic abilities, and inference paradigms, providing insights for future …",
-      "summary": "Recent video multimodal large language models achieve impressive results across various benchmarks.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Video Understanding",
-        "Multimodal Evaluation",
-        "Benchmark Design"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:sNmaIFBj_lkC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6030082362429196172",
-        "paper": "https://arxiv.org/abs/2604.01569",
-        "code": "https://github.com/marinero4972/VideoZeroBench"
-      },
-      "repo": "marinero4972/VideoZeroBench",
-      "repo_label": "",
-      "github": {
-        "name": "VideoZeroBench",
-        "full_name": "marinero4972/VideoZeroBench",
-        "url": "https://github.com/marinero4972/VideoZeroBench",
-        "description": "Official implementation of \"VideoZeroBench: Probing the Limits of Video MLLMs with Spatio-Temporal Evidence Verification\"",
-        "stars": 28,
-        "stars_display": "28",
-        "forks": 0,
-        "forks_display": "0",
-        "watchers": 1,
-        "language": "Python",
-        "topics": [],
-        "updated_at": "2026-11-30T12:53:30Z",
-        "source": "github_api"
-      },
-      "thumbnail": "",
-      "visual_tone": 1,
       "citation_rank": 72,
       "selected": false,
       "selection_reasons": []
@@ -2478,7 +2698,7 @@
       "venue_display": "NeurIPS D&B, 2026",
       "venue_short": "NeurIPS",
       "year": 2026,
-      "citations": 12,
+      "citations": 13,
       "metadata": [
         {
           "key": "publication_date",
@@ -3253,96 +3473,6 @@
       "selection_reasons": []
     },
     {
-      "scholar_id": "vi3W-m8AAAAJ:k8Z6L05lTy4C",
-      "title": "Think Visually, Reason Textually: Vision-Language Synergy in ARC",
-      "short_title": "TVRT",
-      "authors": [
-        {
-          "name": "Beichen Zhang",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Yuhang Zang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaoyi Dong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhang Cao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Dahua Lin",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiaqi Wang",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 7,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Jiaqi Wang",
-      "venue": "CVPR, 2026",
-      "venue_display": "CVPR, 2026",
-      "venue_short": "CVPR",
-      "year": 2026,
-      "citations": 6,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/11/19"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "CVPR, 2026"
-        }
-      ],
-      "description": "Abstract reasoning from minimal examples remains a core unsolved problem for frontier foundation models such as GPT-5 and Grok 4. These models still fail to infer structured transformation rules from a handful of examples, which is a key hallmark of human intelligence. The Abstraction and Reasoning Corpus for Artificial General Intelligence (ARC-AGI) provides a rigorous testbed for this capability, demanding conceptual rule induction and transfer to novel tasks. Most existing methods treat ARC-AGI as a purely textual reasoning task, overlooking the fact that humans rely heavily on visual abstraction when solving such puzzles. However, our pilot experiments reveal a paradox: naively rendering ARC-AGI grids as images degrades performance due to imprecise rule execution. This leads to our central hypothesis that vision and language possess complementary strengths across distinct reasoning stages: vision supports global pattern abstraction and verification, whereas language specializes in symbolic rule formulation and precise execution. Building on this insight, we introduce two synergistic strategies: (1) Vision-Language Synergy Reasoning (VLSR), which decomposes ARC-AGI into modality-aligned subtasks; and (2) Modality-Switch Self-Correction (MSSC), which leverages vision to verify text-based reasoning for intrinsic error correction. Extensive experiments demonstrate that our approach yields up to a 4.33\\% improvement over text-only baselines across diverse flagship models and multiple ARC-AGI tasks. Our findings suggest that unifying visual abstraction with linguistic reasoning is a crucial step toward achieving generalizable …",
-      "summary": "Abstract reasoning from minimal examples remains a core unsolved problem for frontier foundation models such as GPT-5 and Grok 4.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Visual Reasoning",
-        "Foundation Models"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:k8Z6L05lTy4C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3253532834258310800,8774237926412218040",
-        "paper": "https://arxiv.org/abs/2511.15703"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 5,
-      "citation_rank": 78,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
       "scholar_id": "vi3W-m8AAAAJ:HeT0ZceujKMC",
       "title": "Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields",
       "short_title": "Workflow-gym",
@@ -3693,7 +3823,7 @@
       "venue_display": "arXiv preprint arXiv:2606.11042, 2026",
       "venue_short": "arXiv",
       "year": 2026,
-      "citations": 6,
+      "citations": 7,
       "metadata": [
         {
           "key": "publication_date",
@@ -3723,6 +3853,96 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 2,
+      "citation_rank": 78,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:k8Z6L05lTy4C",
+      "title": "Think Visually, Reason Textually: Vision-Language Synergy in ARC",
+      "short_title": "TVRT",
+      "authors": [
+        {
+          "name": "Beichen Zhang",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Yuhang Zang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoyi Dong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Dahua Lin",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaqi Wang",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 7,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": true,
+      "corresponding_fallback_author": "Jiaqi Wang",
+      "venue": "CVPR, 2026",
+      "venue_display": "CVPR, 2026",
+      "venue_short": "CVPR",
+      "year": 2026,
+      "citations": 6,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/11/19"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "CVPR, 2026"
+        }
+      ],
+      "description": "Abstract reasoning from minimal examples remains a core unsolved problem for frontier foundation models such as GPT-5 and Grok 4. These models still fail to infer structured transformation rules from a handful of examples, which is a key hallmark of human intelligence. The Abstraction and Reasoning Corpus for Artificial General Intelligence (ARC-AGI) provides a rigorous testbed for this capability, demanding conceptual rule induction and transfer to novel tasks. Most existing methods treat ARC-AGI as a purely textual reasoning task, overlooking the fact that humans rely heavily on visual abstraction when solving such puzzles. However, our pilot experiments reveal a paradox: naively rendering ARC-AGI grids as images degrades performance due to imprecise rule execution. This leads to our central hypothesis that vision and language possess complementary strengths across distinct reasoning stages: vision supports global pattern abstraction and verification, whereas language specializes in symbolic rule formulation and precise execution. Building on this insight, we introduce two synergistic strategies: (1) Vision-Language Synergy Reasoning (VLSR), which decomposes ARC-AGI into modality-aligned subtasks; and (2) Modality-Switch Self-Correction (MSSC), which leverages vision to verify text-based reasoning for intrinsic error correction. Extensive experiments demonstrate that our approach yields up to a 4.33\\% improvement over text-only baselines across diverse flagship models and multiple ARC-AGI tasks. Our findings suggest that unifying visual abstraction with linguistic reasoning is a crucial step toward achieving generalizable …",
+      "summary": "Abstract reasoning from minimal examples remains a core unsolved problem for frontier foundation models such as GPT-5 and Grok 4.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Visual Reasoning",
+        "Foundation Models"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:k8Z6L05lTy4C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3253532834258310800,8774237926412218040",
+        "paper": "https://arxiv.org/abs/2511.15703"
+      },
+      "repo": "",
+      "repo_label": "",
+      "github": {},
+      "thumbnail": "",
+      "visual_tone": 5,
       "citation_rank": 79,
       "selected": false,
       "selection_reasons": []
@@ -3993,7 +4213,7 @@
       "venue_display": "EMNLP, 2026",
       "venue_short": "EMNLP",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "metadata": [
         {
           "key": "publication_date",
@@ -4120,7 +4340,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 85,
+      "citation_rank": 86,
       "selected": false,
       "selection_reasons": []
     },
@@ -4253,208 +4473,7 @@
       },
       "thumbnail": "",
       "visual_tone": 5,
-      "citation_rank": 86,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:6yz0xqPARnAC",
-      "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
-      "short_title": "PixelBench",
-      "authors": [
-        {
-          "name": "Haoquan Zhang",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Feiyang Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Juanxi Tian",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Wanhua Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Weiyang Liu",
-          "is_self": false,
-          "roles": []
-        }
-      ],
-      "author_count": 6,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": false,
-      "corresponding_fallback_author": "",
-      "venue": "arXiv preprint arXiv:2611.02540",
-      "venue_display": "arXiv preprint arXiv:2611.02540, 2026",
-      "venue_short": "arXiv",
-      "year": 2026,
-      "citations": 1,
-      "metadata": [],
-      "description": "",
-      "summary": "",
-      "detail_metadata_available": false,
-      "topics": [
-        "Multimodal Evaluation",
-        "LLM Evaluation",
-        "Benchmark Design"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:6yz0xqPARnAC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2253325216612084007",
-        "paper": "https://arxiv.org/abs/2611.02540",
-        "code": "https://github.com/HaoquanZhang/PixelBench"
-      },
-      "repo": "HaoquanZhang/PixelBench",
-      "repo_label": "",
-      "github": {
-        "name": "PixelBench",
-        "full_name": "HaoquanZhang/PixelBench",
-        "url": "https://github.com/HaoquanZhang/PixelBench",
-        "description": "Official Implementation of PixelBench and Pixel Reconstruction Tuning",
-        "stars": 24,
-        "stars_display": "24",
-        "forks": 2,
-        "forks_display": "2",
-        "watchers": 0,
-        "language": "Python",
-        "topics": [],
-        "updated_at": "2026-12-10T08:48:23Z",
-        "source": "github_api"
-      },
-      "thumbnail": "",
-      "visual_tone": 3,
-      "citation_rank": 88,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:lvd772isFD0C",
-      "title": "V-ICAL Bench: Evaluating Video In-Context Learning for Multimodal Agents in Interactive Environments",
-      "short_title": "V-ICAL Bench",
-      "authors": [
-        {
-          "name": "Ziqian Fan",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Shibo Xu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Junjie Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiangyu Zhao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Shengyuan Ding",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yifan Yang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhenjie Yang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Yue Zhou",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Zhihang Zhong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xue Yang",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 11,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Xue Yang",
-      "venue": "arXiv preprint arXiv:2609.15683",
-      "venue_display": "arXiv preprint arXiv:2609.15683, 2026",
-      "venue_short": "arXiv",
-      "year": 2026,
-      "citations": 1,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2026/9/14"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "arXiv preprint arXiv:2609.15683"
-        }
-      ],
-      "description": "While In-Context Learning (ICL) enables models to adapt from exemplars without parameter updates, multimodal ICL remains largely underexplored, particularly regarding video demonstrations in interactive environments. For multimodal agents, learning from videos presents unique challenges: they must translate in-context demonstrations into executable policies, ground these policies in novel visual states, and iteratively refine actions based on environmental feedback. We introduce V-ICAL, a novel benchmark designed to evaluate video-based ICL for multimodal agents. Comprising 342 interactive tasks across 37 environments, V-ICAL utilizes human-curated demonstration videos as task-specific behavioral exemplars, evaluating agents through sustained interaction from a target initialization. The benchmark seamlessly connects in-context knowledge induction with core agentic capabilities, including state grounding, temporal memory, planning, and adaptation in dynamic environments. Extensive evaluations across 19 state-of-the-art multimodal agents reveal significant limitations: the best-performing model, Seed-2.1-Pro, achieves a score of only 54.4/100, while other leading models (e.g., Gemini-3.1-Pro, GPT-5.6) fail to surpass 50, far below the human baseline of 83.6. Controlled comparisons further demonstrate that current agents struggle to reliably translate video exemplars into effective policies, failing to yield consistent performance gains. Ultimately, V-ICAL exposes a critical gap in the ICL capabilities of multimodal agents, underscoring an urgent need for future research.",
-      "summary": "While In-Context Learning (ICL) enables models to adapt from exemplars without parameter updates, multimodal ICL remains largely underexplored, particularly regarding video demonstrations in interactive environments.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Agentic Systems",
-        "Video Understanding",
-        "Multimodal Evaluation"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:lvd772isFD0C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14873543367261059729",
-        "paper": "https://arxiv.org/abs/2609.15683"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 4,
-      "citation_rank": 89,
+      "citation_rank": 87,
       "selected": false,
       "selection_reasons": []
     },
@@ -4618,14 +4637,14 @@
         "full_name": "Multimedia-Semantic-Analytics-Lab/SAMTok-v2",
         "url": "https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2",
         "description": "SAMTok-v2 Official Implementation",
-        "stars": 15,
-        "stars_display": "15",
+        "stars": 18,
+        "stars_display": "18",
         "forks": 0,
         "forks_display": "0",
         "watchers": 1,
         "language": "Jupyter Notebook",
         "topics": [],
-        "updated_at": "2026-12-12T11:34:11Z",
+        "updated_at": "2026-12-18T11:14:51Z",
         "source": "github_api"
       },
       "thumbnail": "",
@@ -4717,14 +4736,14 @@
         "full_name": "Liuziyu77/Visual-RFT",
         "url": "https://github.com/Liuziyu77/Visual-RFT",
         "description": "Official repository of 'Visual-RFT: Visual Reinforcement Fine-Tuning' & 'Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning'’",
-        "stars": 2279,
-        "stars_display": "2,279",
+        "stars": 2282,
+        "stars_display": "2,282",
         "forks": 111,
         "forks_display": "111",
         "watchers": 13,
         "language": "Jupyter Notebook",
         "topics": [],
-        "updated_at": "2026-12-08T14:14:34Z",
+        "updated_at": "2026-12-18T05:35:32Z",
         "source": "github_api"
       },
       "thumbnail": "",
@@ -5059,7 +5078,7 @@
       "venue_display": "arXiv preprint arXiv:2508.18265, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 2315,
+      "citations": 2387,
       "metadata": [
         {
           "key": "publication_date",
@@ -5159,7 +5178,7 @@
       "venue_display": "IEEE/CVF International Conference on Computer Vision (ICCV), 2025",
       "venue_short": "ICCV",
       "year": 2025,
-      "citations": 726,
+      "citations": 733,
       "metadata": [
         {
           "key": "publication_date",
@@ -5193,14 +5212,14 @@
         "full_name": "Liuziyu77/Visual-RFT",
         "url": "https://github.com/Liuziyu77/Visual-RFT",
         "description": "Official repository of 'Visual-RFT: Visual Reinforcement Fine-Tuning' & 'Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning'’",
-        "stars": 2279,
-        "stars_display": "2,279",
+        "stars": 2282,
+        "stars_display": "2,282",
         "forks": 111,
         "forks_display": "111",
         "watchers": 13,
         "language": "Jupyter Notebook",
         "topics": [],
-        "updated_at": "2026-12-08T14:14:34Z",
+        "updated_at": "2026-12-18T05:35:32Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/visual-rft.webp",
@@ -5307,7 +5326,7 @@
       "venue_display": "CVPR, 2025",
       "venue_short": "CVPR",
       "year": 2025,
-      "citations": 290,
+      "citations": 305,
       "metadata": [
         {
           "key": "publication_date",
@@ -5366,7 +5385,7 @@
       "venue_display": "Technical report, Technical report, Bytedance, 2025. URL https://lf3-static …",
       "venue_short": "Technical report",
       "year": 2025,
-      "citations": 225,
+      "citations": 228,
       "metadata": [
         {
           "key": "publication_date",
@@ -5812,7 +5831,7 @@
       "venue_display": "arXiv preprint arXiv:2508.15763, 2025",
       "venue_short": "arXiv",
       "year": 2025,
-      "citations": 134,
+      "citations": 136,
       "metadata": [
         {
           "key": "publication_date",
@@ -5940,7 +5959,7 @@
       "venue_display": "NeurIPS D&B Oral, 2025",
       "venue_short": "NeurIPS",
       "year": 2025,
-      "citations": 118,
+      "citations": 121,
       "metadata": [
         {
           "key": "publication_date",
@@ -6075,6 +6094,121 @@
       "thumbnail": "",
       "visual_tone": 2,
       "citation_rank": 32,
+      "selected": false,
+      "selection_reasons": []
+    },
+    {
+      "scholar_id": "vi3W-m8AAAAJ:pyW8ca7W8N0C",
+      "title": "VideoRoPE: What Makes for Good Video Rotary Position Embedding?",
+      "short_title": "VideoRoPE",
+      "authors": [
+        {
+          "name": "Xilin Wei",
+          "is_self": false,
+          "roles": [
+            "first"
+          ]
+        },
+        {
+          "name": "Xiaoran Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Zang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xiaoyi Dong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Pan Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yuhang Cao",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jian Tong",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": []
+        },
+        {
+          "name": "Qipeng Guo",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Jiaqi Wang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Xipeng Qiu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Dahua Lin",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 12,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": true,
+      "corresponding_fallback_author": "Dahua Lin",
+      "venue": "ICML Oral, 2025",
+      "venue_display": "ICML Oral, 2025",
+      "venue_short": "ICML Oral",
+      "year": 2025,
+      "citations": 94,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/2/7"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "ICML Oral, 2025"
+        }
+      ],
+      "description": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge. This work first introduces a comprehensive analysis that identifies four key characteristics essential for the effective adaptation of RoPE to video, which have not been fully considered in prior work. As part of our analysis, we introduce a challenging V-NIAH-D (Visual Needle-In-A-Haystack with Distractors) task, which adds periodic distractors into V-NIAH. The V-NIAH-D task demonstrates that previous RoPE variants, lacking appropriate temporal dimension allocation, are easily misled by distractors. Based on our analysis, we introduce \\textbf{VideoRoPE}, with a \\textit{3D structure} designed to preserve spatio-temporal relationships. VideoRoPE features \\textit{low-frequency temporal allocation} to mitigate periodic oscillations, a \\textit{diagonal layout} to maintain spatial symmetry, and \\textit{adjustable temporal spacing} to decouple temporal and spatial indexing. VideoRoPE consistently surpasses previous RoPE variants, across diverse downstream tasks such as long video retrieval, video understanding, and video hallucination. Our code will be available at \\href{https://github.com/Wiselnn570/VideoRoPE}{https://github.com/Wiselnn570/VideoRoPE}.",
+      "summary": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Long-Context Modeling",
+        "Video Understanding"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:pyW8ca7W8N0C",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4952939055477709559,4733313601064898879",
+        "paper": "https://arxiv.org/abs/2502.05173"
+      },
+      "repo": "",
+      "repo_label": "",
+      "github": {},
+      "thumbnail": "",
+      "visual_tone": 1,
+      "citation_rank": 35,
       "selected": false,
       "selection_reasons": []
     },
@@ -6344,7 +6478,7 @@
       "venue_display": "Science China Information Sciences, 2025 68 (12), 221301",
       "venue_short": "Science China Info",
       "year": 2025,
-      "citations": 91,
+      "citations": 93,
       "metadata": [
         {
           "key": "publication_date",
@@ -6516,121 +6650,6 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 37,
-      "selected": false,
-      "selection_reasons": []
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:pyW8ca7W8N0C",
-      "title": "VideoRoPE: What Makes for Good Video Rotary Position Embedding?",
-      "short_title": "VideoRoPE",
-      "authors": [
-        {
-          "name": "Xilin Wei",
-          "is_self": false,
-          "roles": [
-            "first"
-          ]
-        },
-        {
-          "name": "Xiaoran Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhang Zang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xiaoyi Dong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Pan Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yuhang Cao",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jian Tong",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": []
-        },
-        {
-          "name": "Qipeng Guo",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Jiaqi Wang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Xipeng Qiu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Dahua Lin",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 12,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": true,
-      "corresponding_fallback_author": "Dahua Lin",
-      "venue": "ICML Oral, 2025",
-      "venue_display": "ICML Oral, 2025",
-      "venue_short": "ICML Oral",
-      "year": 2025,
-      "citations": 90,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/2/7"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "ICML Oral, 2025"
-        }
-      ],
-      "description": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge. This work first introduces a comprehensive analysis that identifies four key characteristics essential for the effective adaptation of RoPE to video, which have not been fully considered in prior work. As part of our analysis, we introduce a challenging V-NIAH-D (Visual Needle-In-A-Haystack with Distractors) task, which adds periodic distractors into V-NIAH. The V-NIAH-D task demonstrates that previous RoPE variants, lacking appropriate temporal dimension allocation, are easily misled by distractors. Based on our analysis, we introduce \\textbf{VideoRoPE}, with a \\textit{3D structure} designed to preserve spatio-temporal relationships. VideoRoPE features \\textit{low-frequency temporal allocation} to mitigate periodic oscillations, a \\textit{diagonal layout} to maintain spatial symmetry, and \\textit{adjustable temporal spacing} to decouple temporal and spatial indexing. VideoRoPE consistently surpasses previous RoPE variants, across diverse downstream tasks such as long video retrieval, video understanding, and video hallucination. Our code will be available at \\href{https://github.com/Wiselnn570/VideoRoPE}{https://github.com/Wiselnn570/VideoRoPE}.",
-      "summary": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Long-Context Modeling",
-        "Video Understanding"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:pyW8ca7W8N0C",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4952939055477709559,4733313601064898879",
-        "paper": "https://arxiv.org/abs/2502.05173"
-      },
-      "repo": "",
-      "repo_label": "",
-      "github": {},
-      "thumbnail": "",
-      "visual_tone": 1,
       "citation_rank": 38,
       "selected": false,
       "selection_reasons": []
@@ -7459,7 +7478,7 @@
       "venue_display": "CVPR Spotlight, 2025",
       "venue_short": "CVPR",
       "year": 2025,
-      "citations": 43,
+      "citations": 44,
       "metadata": [
         {
           "key": "publication_date",
@@ -7490,7 +7509,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 5,
-      "citation_rank": 54,
+      "citation_rank": 53,
       "selected": false,
       "selection_reasons": []
     },
@@ -7570,7 +7589,7 @@
       "venue_display": "ACL Findings, 2025",
       "venue_short": "ACL",
       "year": 2025,
-      "citations": 40,
+      "citations": 41,
       "metadata": [
         {
           "key": "publication_date",
@@ -7846,6 +7865,127 @@
       ]
     },
     {
+      "scholar_id": "vi3W-m8AAAAJ:u_35RYKgDlwC",
+      "title": "Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement",
+      "short_title": "Condor",
+      "authors": [
+        {
+          "name": "Maosong Cao",
+          "is_self": false,
+          "roles": [
+            "first",
+            "equal"
+          ]
+        },
+        {
+          "name": "Taolin Zhang",
+          "is_self": false,
+          "roles": [
+            "equal"
+          ]
+        },
+        {
+          "name": "Mo Li",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Chuyu Zhang",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Yunxin Liu",
+          "is_self": false,
+          "roles": []
+        },
+        {
+          "name": "Haodong Duan",
+          "is_self": true,
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "name": "Songyang Zhang",
+          "is_self": false,
+          "roles": [
+            "corresponding",
+            "project_lead"
+          ]
+        },
+        {
+          "name": "Kai Chen",
+          "is_self": false,
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "author_count": 8,
+      "authors_truncated": false,
+      "group_authored": false,
+      "author_order": "contribution",
+      "author_annotations_suppressed": false,
+      "corresponding_fallback": false,
+      "corresponding_fallback_author": "",
+      "venue": "ACL, 2025",
+      "venue_display": "ACL, 2025",
+      "venue_short": "ACL",
+      "year": 2025,
+      "citations": 33,
+      "metadata": [
+        {
+          "key": "publication_date",
+          "label": "Publication date",
+          "value": "2025/1/21"
+        },
+        {
+          "key": "journal",
+          "label": "Journal",
+          "value": "ACL, 2025"
+        }
+      ],
+      "description": "The quality of Supervised Fine-Tuning (SFT) data plays a critical role in enhancing the conversational capabilities of Large Language Models (LLMs). However, the availability of high-quality human-annotated SFT data has become a significant bottleneck for LLMs, necessitating a greater reliance on synthetic training data. In this work, we introduce Condor, a two-stage synthetic data generation framework that incorporates World Knowledge Trees and Self-Reflection Refinement to produce highquality SFT data at scale. Our experimental results demonstrate that a base model finetuned on only 20K Condor-generated samples achieves superior performance compared to instruct model trained with RLHF. The additional refinement stage in Condor further enables iterative self-improvement for LLMs at various scales (up to 72B), validating the effectiveness of our approach. Furthermore, our investigation into the scaling of synthetic data in posttraining reveals substantial unexplored potential for performance improvements, opening promising avenues for future research. 1 2",
+      "summary": "Condor synthesizes and refines knowledge-intensive instruction data to strengthen language-model alignment without relying on a fixed seed dataset.",
+      "detail_metadata_available": true,
+      "topics": [
+        "Data-Centric Learning",
+        "Model Adaptation",
+        "Model Alignment"
+      ],
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:u_35RYKgDlwC",
+        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4268770059904073612,15885391476095040677",
+        "paper": "https://aclanthology.org/2025.acl-long.1091/",
+        "code": "https://github.com/InternLM/Condor"
+      },
+      "repo": "InternLM/Condor",
+      "repo_label": "",
+      "github": {
+        "name": "Condor",
+        "full_name": "InternLM/Condor",
+        "url": "https://github.com/InternLM/Condor",
+        "description": " [ACL 2025] An official pytorch implement of the paper: Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement",
+        "stars": 41,
+        "stars_display": "41",
+        "forks": 5,
+        "forks_display": "5",
+        "watchers": 2,
+        "language": null,
+        "topics": [],
+        "updated_at": "2026-10-13T09:58:44Z",
+        "source": "github_api"
+      },
+      "thumbnail": "/images/publications/condor.webp",
+      "visual_tone": 1,
+      "citation_rank": 59,
+      "selected": true,
+      "selection_reasons": [
+        "lead_author_and_influential"
+      ]
+    },
+    {
       "scholar_id": "vi3W-m8AAAAJ:4OULZ7Gr8RgC",
       "title": "Redundancy Principles for MLLMs Benchmarks",
       "short_title": "Redundancy Principle",
@@ -7964,127 +8104,6 @@
       },
       "thumbnail": "/images/publications/redundancy-principle.webp",
       "visual_tone": 5,
-      "citation_rank": 59,
-      "selected": true,
-      "selection_reasons": [
-        "lead_author_and_influential"
-      ]
-    },
-    {
-      "scholar_id": "vi3W-m8AAAAJ:u_35RYKgDlwC",
-      "title": "Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement",
-      "short_title": "Condor",
-      "authors": [
-        {
-          "name": "Maosong Cao",
-          "is_self": false,
-          "roles": [
-            "first",
-            "equal"
-          ]
-        },
-        {
-          "name": "Taolin Zhang",
-          "is_self": false,
-          "roles": [
-            "equal"
-          ]
-        },
-        {
-          "name": "Mo Li",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Chuyu Zhang",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Yunxin Liu",
-          "is_self": false,
-          "roles": []
-        },
-        {
-          "name": "Haodong Duan",
-          "is_self": true,
-          "roles": [
-            "corresponding"
-          ]
-        },
-        {
-          "name": "Songyang Zhang",
-          "is_self": false,
-          "roles": [
-            "corresponding",
-            "project_lead"
-          ]
-        },
-        {
-          "name": "Kai Chen",
-          "is_self": false,
-          "roles": [
-            "corresponding"
-          ]
-        }
-      ],
-      "author_count": 8,
-      "authors_truncated": false,
-      "group_authored": false,
-      "author_order": "contribution",
-      "author_annotations_suppressed": false,
-      "corresponding_fallback": false,
-      "corresponding_fallback_author": "",
-      "venue": "ACL, 2025",
-      "venue_display": "ACL, 2025",
-      "venue_short": "ACL",
-      "year": 2025,
-      "citations": 32,
-      "metadata": [
-        {
-          "key": "publication_date",
-          "label": "Publication date",
-          "value": "2025/1/21"
-        },
-        {
-          "key": "journal",
-          "label": "Journal",
-          "value": "ACL, 2025"
-        }
-      ],
-      "description": "The quality of Supervised Fine-Tuning (SFT) data plays a critical role in enhancing the conversational capabilities of Large Language Models (LLMs). However, the availability of high-quality human-annotated SFT data has become a significant bottleneck for LLMs, necessitating a greater reliance on synthetic training data. In this work, we introduce Condor, a two-stage synthetic data generation framework that incorporates World Knowledge Trees and Self-Reflection Refinement to produce highquality SFT data at scale. Our experimental results demonstrate that a base model finetuned on only 20K Condor-generated samples achieves superior performance compared to instruct model trained with RLHF. The additional refinement stage in Condor further enables iterative self-improvement for LLMs at various scales (up to 72B), validating the effectiveness of our approach. Furthermore, our investigation into the scaling of synthetic data in posttraining reveals substantial unexplored potential for performance improvements, opening promising avenues for future research. 1 2",
-      "summary": "Condor synthesizes and refines knowledge-intensive instruction data to strengthen language-model alignment without relying on a fixed seed dataset.",
-      "detail_metadata_available": true,
-      "topics": [
-        "Data-Centric Learning",
-        "Model Adaptation",
-        "Model Alignment"
-      ],
-      "links": {
-        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vi3W-m8AAAAJ&pagesize=100&citation_for_view=vi3W-m8AAAAJ:u_35RYKgDlwC",
-        "citations": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4268770059904073612,15885391476095040677",
-        "paper": "https://aclanthology.org/2025.acl-long.1091/",
-        "code": "https://github.com/InternLM/Condor"
-      },
-      "repo": "InternLM/Condor",
-      "repo_label": "",
-      "github": {
-        "name": "Condor",
-        "full_name": "InternLM/Condor",
-        "url": "https://github.com/InternLM/Condor",
-        "description": " [ACL 2025] An official pytorch implement of the paper: Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement",
-        "stars": 41,
-        "stars_display": "41",
-        "forks": 5,
-        "forks_display": "5",
-        "watchers": 2,
-        "language": null,
-        "topics": [],
-        "updated_at": "2026-10-13T09:58:44Z",
-        "source": "github_api"
-      },
-      "thumbnail": "/images/publications/condor.webp",
-      "visual_tone": 1,
       "citation_rank": 60,
       "selected": true,
       "selection_reasons": [
@@ -9228,7 +9247,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 3,
-      "citation_rank": 87,
+      "citation_rank": 88,
       "selected": false,
       "selection_reasons": []
     },
@@ -9327,7 +9346,7 @@
       "venue_display": "European Conference on Computer Vision (ECCV), 2024",
       "venue_short": "ECCV",
       "year": 2024,
-      "citations": 3423,
+      "citations": 3456,
       "metadata": [
         {
           "key": "publication_date",
@@ -9361,7 +9380,7 @@
         "name": "MMBench",
         "full_name": "open-compass/MMBench",
         "url": "https://github.com/open-compass/MMBench",
-        "description": "Official Repo of \"MMBench: Is Your Multi-modal Model an All-around Player?\"",
+        "description": "",
         "stars": 312,
         "stars_display": "312",
         "forks": 19,
@@ -9369,8 +9388,8 @@
         "watchers": 2,
         "language": null,
         "topics": [],
-        "updated_at": "2026-10-26T08:57:23Z",
-        "source": "github_api"
+        "updated_at": null,
+        "source": "github_html"
       },
       "thumbnail": "/images/publications/mmbench.webp",
       "visual_tone": 2,
@@ -9462,7 +9481,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 1615,
+      "citations": 1635,
       "metadata": [
         {
           "key": "publication_date",
@@ -9926,7 +9945,7 @@
       "venue_display": "arXiv preprint arXiv:2403.17297, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 846,
+      "citations": 855,
       "metadata": [
         {
           "key": "publication_date",
@@ -10041,7 +10060,7 @@
       "venue_display": "ACM International Conference on Multimedia (MM), 2024",
       "venue_short": "ACM MM",
       "year": 2024,
-      "citations": 775,
+      "citations": 786,
       "metadata": [
         {
           "key": "publication_date",
@@ -10074,14 +10093,14 @@
         "full_name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
-        "stars": 4517,
-        "stars_display": "4,517",
-        "forks": 818,
-        "forks_display": "818",
+        "stars": 4521,
+        "stars_display": "4,521",
+        "forks": 840,
+        "forks_display": "840",
         "watchers": 14,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-12-11T16:33:30Z",
+        "updated_at": "2026-12-19T13:26:07Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/vlmevalkit.webp",
@@ -10196,7 +10215,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 585,
+      "citations": 588,
       "metadata": [
         {
           "key": "publication_date",
@@ -10384,7 +10403,7 @@
       "venue_display": "arXiv preprint arXiv:2401.16420, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 485,
+      "citations": 489,
       "metadata": [
         {
           "key": "publication_date",
@@ -10472,7 +10491,7 @@
       "venue_display": "Empirical Methods in Natural Language Processing (EMNLP), Findings, 2024",
       "venue_short": "EMNLP",
       "year": 2024,
-      "citations": 388,
+      "citations": 393,
       "metadata": [
         {
           "key": "publication_date",
@@ -10680,7 +10699,7 @@
       "venue_display": "arXiv preprint arXiv:2407.03320, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 344,
+      "citations": 348,
       "metadata": [
         {
           "key": "publication_date",
@@ -10810,14 +10829,14 @@
         "full_name": "open-compass/VLMEvalKit",
         "url": "https://github.com/open-compass/VLMEvalKit",
         "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
-        "stars": 4517,
-        "stars_display": "4,517",
-        "forks": 818,
-        "forks_display": "818",
+        "stars": 4521,
+        "stars_display": "4,521",
+        "forks": 840,
+        "forks_display": "840",
         "watchers": 14,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-12-11T16:33:30Z",
+        "updated_at": "2026-12-19T13:26:07Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/mmbench-video.webp",
@@ -11130,7 +11149,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 206,
+      "citations": 209,
       "metadata": [
         {
           "key": "publication_date",
@@ -11237,7 +11256,7 @@
       "venue_display": "Annual Meeting of the Association for Computational Linguistics (ACL), Findings, 2024",
       "venue_short": "ACL",
       "year": 2024,
-      "citations": 180,
+      "citations": 181,
       "metadata": [
         {
           "key": "publication_date",
@@ -11354,7 +11373,7 @@
       "venue_display": "arXiv preprint arXiv:2411.15296, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 128,
+      "citations": 129,
       "metadata": [
         {
           "key": "publication_date",
@@ -11487,16 +11506,16 @@
         "name": "BotChat",
         "full_name": "open-compass/BotChat",
         "url": "https://github.com/open-compass/BotChat",
-        "description": "Evaluating LLMs' multi-round chatting capability via assessing conversations generated by two LLM instances.",
+        "description": "",
         "stars": 164,
         "stars_display": "164",
         "forks": 6,
         "forks_display": "6",
         "watchers": 1,
-        "language": "Jupyter Notebook",
+        "language": null,
         "topics": [],
-        "updated_at": "2026-12-11T01:30:42Z",
-        "source": "github_api"
+        "updated_at": null,
+        "source": "github_html"
       },
       "thumbnail": "/images/publications/botchat.webp",
       "visual_tone": 5,
@@ -11672,7 +11691,7 @@
       "venue_display": "arXiv preprint arXiv:2412.09596, 2024",
       "venue_short": "arXiv",
       "year": 2024,
-      "citations": 64,
+      "citations": 66,
       "metadata": [
         {
           "key": "publication_date",
@@ -11703,7 +11722,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 45,
+      "citation_rank": 44,
       "selected": false,
       "selection_reasons": []
     },
@@ -11775,7 +11794,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
       "venue_short": "NeurIPS",
       "year": 2024,
-      "citations": 60,
+      "citations": 61,
       "metadata": [
         {
           "key": "publication_date",
@@ -12139,7 +12158,7 @@
       "venue_display": "arXiv preprint arXiv:2309.15112, 2023",
       "venue_short": "arXiv",
       "year": 2023,
-      "citations": 408,
+      "citations": 409,
       "metadata": [
         {
           "key": "publication_date",
@@ -12195,7 +12214,7 @@
       "venue_display": "InternLM Project, https://github.com/InternLM/InternLM, 2023",
       "venue_short": "InternLM Project",
       "year": 2023,
-      "citations": 331,
+      "citations": 332,
       "metadata": [
         {
           "key": "publication_date",
@@ -12326,7 +12345,7 @@
       "venue_display": "Conference on Neural Information Processing Systems (NeurIPS), Datasets & Benchmarks Track, 2023",
       "venue_short": "NeurIPS",
       "year": 2023,
-      "citations": 278,
+      "citations": 279,
       "metadata": [
         {
           "key": "publication_date",
@@ -12599,7 +12618,7 @@
       "venue_display": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022",
       "venue_short": "CVPR",
       "year": 2022,
-      "citations": 1425,
+      "citations": 1436,
       "metadata": [
         {
           "key": "publication_date",
@@ -12635,8 +12654,8 @@
         "description": "A toolbox for skeleton-based action recognition.",
         "stars": 1268,
         "stars_display": "1,268",
-        "forks": 237,
-        "forks_display": "237",
+        "forks": 236,
+        "forks_display": "236",
         "watchers": 13,
         "language": "Python",
         "topics": [],
@@ -12693,7 +12712,7 @@
       "venue_display": "ACM International Conference on Multimedia (MM), 2022",
       "venue_short": "ACM MM",
       "year": 2022,
-      "citations": 344,
+      "citations": 345,
       "metadata": [
         {
           "key": "publication_date",
@@ -12729,8 +12748,8 @@
         "description": "A toolbox for skeleton-based action recognition.",
         "stars": 1268,
         "stars_display": "1,268",
-        "forks": 237,
-        "forks_display": "237",
+        "forks": 236,
+        "forks_display": "236",
         "watchers": 13,
         "language": "Python",
         "topics": [],
@@ -12787,7 +12806,7 @@
       "venue_display": "arXiv preprint arXiv:2210.05895, 2022",
       "venue_short": "arXiv",
       "year": 2022,
-      "citations": 143,
+      "citations": 144,
       "metadata": [
         {
           "key": "publication_date",
@@ -12823,8 +12842,8 @@
         "description": "A toolbox for skeleton-based action recognition.",
         "stars": 1268,
         "stars_display": "1,268",
-        "forks": 237,
-        "forks_display": "237",
+        "forks": 236,
+        "forks_display": "236",
         "watchers": 13,
         "language": "Python",
         "topics": [],
@@ -13089,7 +13108,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 69,
+      "citation_rank": 71,
       "selected": false,
       "selection_reasons": []
     },
@@ -13115,7 +13134,7 @@
       "venue_display": "OpenMMLab Project, https://github.com/open-mmlab/mmaction2, 2020",
       "venue_short": "OpenMMLab Project",
       "year": 2020,
-      "citations": 405,
+      "citations": 404,
       "metadata": [
         {
           "key": "publication_date",
@@ -13234,14 +13253,14 @@
         "full_name": "open-mmlab/mmaction2",
         "url": "https://github.com/open-mmlab/mmaction2",
         "description": "OpenMMLab's Next Generation Video Understanding Toolbox and Benchmark",
-        "stars": 5216,
-        "stars_display": "5,216",
+        "stars": 5219,
+        "stars_display": "5,219",
         "forks": 1350,
         "forks_display": "1,350",
         "watchers": 43,
         "language": "Python",
         "topics": [],
-        "updated_at": "2026-12-11T01:22:42Z",
+        "updated_at": "2026-12-19T14:28:20Z",
         "source": "github_api"
       },
       "thumbnail": "/images/publications/omnisource.webp",
@@ -13410,7 +13429,7 @@
       "github": {},
       "thumbnail": "",
       "visual_tone": 4,
-      "citation_rank": 35,
+      "citation_rank": 37,
       "selected": false,
       "selection_reasons": []
     }
@@ -13421,35 +13440,35 @@
       "full_name": "open-compass/VLMEvalKit",
       "url": "https://github.com/open-compass/VLMEvalKit",
       "description": "An all-in-one evaluation toolkit for large vision-language and multimodal models. It connects model inference, benchmark execution, scoring, and result comparison in one reproducible workflow used by both researchers and practitioners.",
-      "stars": 4517,
-      "stars_display": "4,517",
-      "forks": 818,
-      "forks_display": "818",
+      "stars": 4521,
+      "stars_display": "4,521",
+      "forks": 840,
+      "forks_display": "840",
       "watchers": 14,
-      "language": "Python",
+      "language": null,
       "topics": [
         "Multimodal Evaluation",
         "Evaluation Infrastructure"
       ],
-      "updated_at": "2026-12-11T16:33:30Z",
-      "source": "github_api"
+      "updated_at": null,
+      "source": "github_html"
     },
     {
       "name": "OpenCompass",
       "full_name": "open-compass/opencompass",
       "url": "https://github.com/open-compass/opencompass",
       "description": "A comprehensive platform for evaluating large language and multimodal models. Its modular configs, task scheduling, evaluators, and reporting tools make broad and reproducible model comparisons easier to run and extend.",
-      "stars": 7691,
-      "stars_display": "7,691",
-      "forks": 945,
-      "forks_display": "945",
+      "stars": 7708,
+      "stars_display": "7,708",
+      "forks": 965,
+      "forks_display": "965",
       "watchers": 30,
       "language": "Python",
       "topics": [
         "LLM Evaluation",
         "Benchmarking Platform"
       ],
-      "updated_at": "2026-12-13T05:46:48Z",
+      "updated_at": "2026-12-20T06:24:06Z",
       "source": "github_api"
     },
     {
@@ -13459,24 +13478,24 @@
       "description": "A unified toolbox for skeleton-based action recognition, with strong baselines spanning GCN- and CNN-based methods. It packages training recipes, pretrained models, and benchmark results so new methods can be compared on consistent footing.",
       "stars": 1268,
       "stars_display": "1,268",
-      "forks": 237,
-      "forks_display": "237",
+      "forks": 236,
+      "forks_display": "236",
       "watchers": 13,
-      "language": "Python",
+      "language": null,
       "topics": [
         "Skeleton Action",
         "Video Recognition"
       ],
-      "updated_at": "2026-12-13T04:44:44Z",
-      "source": "github_api"
+      "updated_at": null,
+      "source": "github_html"
     },
     {
       "name": "MMAction2",
       "full_name": "open-mmlab/mmaction2",
       "url": "https://github.com/open-mmlab/mmaction2",
       "description": "OpenMMLab's modular video-understanding toolbox for action recognition, localization, skeleton-based recognition, and related tasks. It offers reusable components, extensive model coverage, and standardized training and inference pipelines.",
-      "stars": 5216,
-      "stars_display": "5,216",
+      "stars": 5219,
+      "stars_display": "5,219",
       "forks": 1350,
       "forks_display": "1,350",
       "watchers": 43,
@@ -13485,7 +13504,7 @@
         "Video Understanding",
         "OpenMMLab"
       ],
-      "updated_at": "2026-12-11T01:22:42Z",
+      "updated_at": "2026-12-19T14:28:20Z",
       "source": "github_api"
     }
   ]

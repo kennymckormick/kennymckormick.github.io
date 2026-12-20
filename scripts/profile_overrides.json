@@ -76,7 +76,18 @@
         "Yuhao Wang", "Ray Zhang", "Jason Li", "Kenny Duan", "Yunhai Tong", "Ming-Hsuan Yang"
       ],
       "author_roles": {"Yunhai Tong": ["corresponding"]},
+      "venue": "ICLR",
+      "year": 2027,
       "repo": "marinero4972/VideoZeroBench"
+    },
+    "V-ICAL Bench: Evaluating Video In-Context Learning for Multimodal Agents in Interactive Environments": {
+      "title": "V-ICAL Bench: Evaluating Video In-Context Learning for Multimodal Agents in Interactive Environments",
+      "short_title": "V-ICAL Bench",
+      "author_roles": {"Xiangyu Zhao": ["project_lead"], "Xue Yang": ["corresponding"]},
+      "venue": "ICLR",
+      "year": 2027,
+      "repo": "VisionXLab/V-ICAL",
+      "links": {"paper": "https://arxiv.org/abs/2609.15683"}
     },
     "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use": {
       "short_title": "Visual-RFT++",
@@ -92,6 +103,8 @@
     "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?": {
       "authors": ["Haoquan Zhang", "Feiyang Liu", "Juanxi Tian", "Wanhua Li", "Haodong Duan", "Weiyang Liu"],
       "author_roles": {"Haodong Duan": ["corresponding"]},
+      "venue": "ICLR",
+      "year": 2027,
       "repo": "HaoquanZhang/PixelBench",
       "links": {"paper": "https://arxiv.org/abs/2611.02540"}
     },
@@ -112,7 +125,8 @@
         "Wenxuan Wang": ["corresponding"],
         "Haodong Duan": ["corresponding"]
       },
-      "venue": "NeurIPS",
+      "venue": "NeurIPS E&D",
+      "venue_short": "NeurIPS",
       "year": 2026,
       "repo": "CUHK-ARISE/VisFactor",
       "links": {"paper": "https://arxiv.org/abs/2502.16435"}
